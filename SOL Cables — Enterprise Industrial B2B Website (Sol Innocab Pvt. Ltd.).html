@@ -1,0 +1,2572 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOL Cables | Sol Innocab Pvt. Ltd. — ISO 9001:2015 &amp; IEEMA Power Cable Manufacturer, Goa</title>
+  <meta name="description" content="Sol Innocab Pvt. Ltd. (SOL Cables) — ISO 9001:2015 certified &amp; IEEMA member manufacturer of Copper Cables, Aluminium XLPE/AB Power Cables, and ACSR/AAAC/AAC Conductors in Kundaim IDC, Goa." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#0B0E14',
+              900: '#131822',
+              800: '#1B2230',
+              700: '#263042',
+            },
+            sol: {
+              red: '#8B1A1A',
+              maroon: '#631010',
+              crimson: '#A82020',
+              amber: '#F2921D',
+              amberDark: '#D47A0E',
+              copper: '#C87533',
+              slate: '#F8FAFC',
+            }
+          },
+          boxShadow: {
+            'enterprise': '0 10px 30px -10px rgba(11, 14, 20, 0.08)',
+            'enterprise-hover': '0 20px 40px -12px rgba(139, 26, 26, 0.16)',
+            'glow-amber': '0 0 32px rgba(242, 146, 29, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .blueprint-dark {
+      background-image:
+        radial-gradient(circle at 80% 15%, rgba(242, 146, 29, 0.12), transparent 42%),
+        radial-gradient(circle at 15% 85%, rgba(139, 26, 26, 0.26), transparent 48%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+    .blueprint-light {
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .cable-layer {
+      cursor: pointer;
+      transition: opacity 0.2s ease, filter 0.2s ease, stroke-width 0.2s ease;
+    }
+    .cable-layer:hover {
+      filter: brightness(1.12);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0B0E14; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #F2921D; }
+
+    /* Print Datasheet Formatting */
+    @media print {
+      body * { visibility: hidden; }
+      #spec-modal, #spec-modal * { visibility: visible; }
+      #spec-modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-sol-slate text-slate-900 font-sans antialiased selection:bg-sol-red selection:text-white">
+
+  <!-- =====================================================================
+       1. TOP ENTERPRISE UTILITY BAR
+  ====================================================================== -->
+  <div class="bg-obsidian-950 text-slate-300 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-sol-amber">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+          </svg>
+          <span>ISO 9001:2015 Certified</span>
+        </span>
+        <span class="text-white/20">|</span>
+        <span class="inline-flex items-center gap-1.5 font-semibold text-white">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          <span>IEEMA Member</span>
+        </span>
+        <span class="hidden md:inline text-white/20">|</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-slate-400">
+          <svg class="w-3.5 h-3.5 text-sol-amber" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+          <span>Plot B50, Kundaim IDC, Ponda, Goa - 403115</span>
+        </span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <a href="tel:+918668797981" class="inline-flex items-center gap-1.5 text-white hover:text-sol-amber transition-colors font-medium">
+          <svg class="w-3.5 h-3.5 text-sol-amber shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          <span>+91 86687 97981</span>
+        </a>
+        <a href="mailto:info@solcables.com" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-sol-amber transition-colors font-medium">
+          <svg class="w-3.5 h-3.5 text-sol-amber shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          <span>info@solcables.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. STICKY GLASSMORPHIC MAIN NAVBAR
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Custom SOL Cables SVG Emblem + Wordmark -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="SOL Cables Home">
+          <svg class="w-12 h-12 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="60" height="60" rx="8" fill="#8B1A1A"/>
+            <!-- Outer Golden-Amber Cable Arc -->
+            <path d="M13 54C13 33.5 27.5 18 47 18" stroke="#F2921D" stroke-width="4.6" stroke-linecap="round"/>
+            <circle cx="49.5" cy="18" r="3.2" stroke="#F2921D" stroke-width="2" fill="#8B1A1A"/>
+            <!-- Middle Golden-Amber Cable Arc -->
+            <path d="M22.5 54C22.5 38.8 33.2 27.5 47 27.5" stroke="#F6AD49" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="49.2" cy="27.5" r="2.6" stroke="#F6AD49" stroke-width="1.8" fill="#8B1A1A"/>
+            <!-- Inner Golden-Amber Cable Arc -->
+            <path d="M31.5 54C31.5 44 38.5 36.5 47 36.5" stroke="#FBBF24" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="48.8" cy="36.5" r="2.1" stroke="#FBBF24" stroke-width="1.6" fill="#8B1A1A"/>
+          </svg>
+          <div class="flex flex-col">
+            <div class="flex items-baseline gap-1 leading-none">
+              <span class="font-display text-2xl sm:text-[28px] font-extrabold tracking-tight text-sol-red uppercase">SOL</span>
+              <span class="text-xs font-bold text-sol-amber">®</span>
+            </div>
+            <span class="font-display text-[11px] sm:text-xs font-extrabold tracking-[0.28em] text-sol-red uppercase mt-0.5">CABLES</span>
+            <span class="text-[9.5px] font-medium text-slate-500 tracking-wide hidden sm:block">Sol Innocab Pvt. Ltd.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-6 text-[13.5px] font-semibold text-slate-700">
+          <a href="#home" class="hover:text-sol-red transition-colors py-2">Home</a>
+          <a href="#products" class="hover:text-sol-red transition-colors py-2">Products</a>
+          <a href="#sizing-tool" class="hover:text-sol-red transition-colors py-2">Engineering Tool</a>
+          <a href="#quality" class="hover:text-sol-red transition-colors py-2">Quality &amp; Approvals</a>
+          <a href="#industries" class="hover:text-sol-red transition-colors py-2">Industries</a>
+          <a href="#insights" class="hover:text-sol-red transition-colors py-2">Insights &amp; Careers</a>
+          <a href="#contact" class="hover:text-sol-red transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Action Controls: RFQ Bag Counter + Request Bulk Quote CTA -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            type="button"
+            onclick="toggleRfqDrawer(true)"
+            class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 text-xs sm:text-sm font-semibold transition-all"
+            aria-label="Open Request for Quote Bag"
+          >
+            <svg class="w-4 h-4 text-sol-red" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z" />
+            </svg>
+            <span class="hidden sm:inline">RFQ Bag</span>
+            <span id="nav-rfq-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sol-red text-white text-[11px] font-bold">1</span>
+          </button>
+
+          <a
+            href="#rfq-builder"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+          >
+            <span>Request Bulk Quote</span>
+            <svg class="w-4 h-4 hidden sm:inline" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button
+            type="button"
+            onclick="toggleMobileMenu()"
+            class="xl:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100"
+            aria-label="Toggle Navigation"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden xl:hidden pb-4 pt-2 border-t border-slate-100 space-y-1">
+        <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Home</a>
+        <a href="#products" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Technical Catalog (10 Products)</a>
+        <a href="#sizing-tool" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Cable Sizing &amp; Ampacity Tool</a>
+        <a href="#quality" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Quality Lab &amp; DISCOM Approvals</a>
+        <a href="#industries" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Industries Served</a>
+        <a href="#insights" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Insights &amp; Careers</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-sol-red">Factory Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       3. HERO SECTION & INTERACTIVE CABLE CROSS-SECTION EXPLORER
+  ====================================================================== -->
+  <section id="home" class="relative overflow-hidden bg-obsidian-950 text-white blueprint-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left 7 Cols: Enterprise Positioning & 4 KPI Metric Cards -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/15 text-[11px] sm:text-xs font-mono font-semibold tracking-wider text-sol-amber">
+            <span class="w-2 h-2 rounded-full bg-sol-amber animate-pulse"></span>
+            <span>ISO 9001:2015 • IEEMA MEMBER • DISCOM EMPANELLED</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.12] text-white">
+            Powering India's <span class="text-transparent bg-clip-text bg-gradient-to-r from-sol-amber via-amber-300 to-orange-400">Grid, Telecom &amp; Industrial</span> Infrastructure
+          </h1>
+
+          <p class="text-sm sm:text-base lg:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            Engineered and manufactured by <strong class="text-white font-semibold">Sol Innocab Pvt. Ltd.</strong> at our <strong class="text-white font-semibold">40,000 sq. ft. facility in Kundaim Industrial Estate, Goa</strong> with an installed output of <strong class="text-sol-amber font-semibold">12 Lakh+ meters/month</strong>. Delivering BIS-compliant Copper Cables, Aluminium Power &amp; AB Cables, and Overhead Conductors for State DISCOMs and EPC leaders.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a
+              href="#products"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-sol-amber hover:bg-sol-amberDark text-obsidian-950 font-bold text-sm sm:text-base shadow-glow-amber transition-all"
+            >
+              <span>Explore Technical Catalog</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+              </svg>
+            </a>
+
+            <a
+              href="#rfq-builder"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base transition-all"
+            >
+              <span>Build Multi-Item RFQ</span>
+              <svg class="w-4 h-4 text-sol-amber" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- 4 Enterprise KPI Metric Cards -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-3.5">
+              <div class="font-display text-xl sm:text-2xl font-extrabold text-sol-amber">12 Lakh+</div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-white mt-0.5">Meters / Month</div>
+              <div class="text-[10.5px] text-slate-400 mt-1">Installed extrusion capacity</div>
+            </div>
+
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-3.5">
+              <div class="font-display text-xl sm:text-2xl font-extrabold text-white">40,000</div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-sol-amber mt-0.5">Sq. Ft. Goa Plant</div>
+              <div class="text-[10.5px] text-slate-400 mt-1">Kundaim IDC, Ponda</div>
+            </div>
+
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-3.5">
+              <div class="font-display text-xl sm:text-2xl font-extrabold text-white">80+</div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-sol-amber mt-0.5">Technical Team</div>
+              <div class="text-[10.5px] text-slate-400 mt-1">Engineers &amp; QA specialists</div>
+            </div>
+
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-3.5">
+              <div class="font-display text-xl sm:text-2xl font-extrabold text-emerald-400">100%</div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-white mt-0.5">IS / IEC Tested</div>
+              <div class="text-[10.5px] text-slate-400 mt-1">Batch RTR certified drums</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Interactive SVG Multi-Layer Cable Cross-Section Visualizer -->
+        <div class="lg:col-span-5">
+          <div class="bg-obsidian-900/95 backdrop-blur-md border border-white/15 rounded-2xl p-5 sm:p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between gap-2 border-b border-white/10 pb-3.5">
+              <div>
+                <span class="text-[10.5px] font-mono uppercase tracking-widest text-sol-amber font-semibold">Interactive CAD Visualizer</span>
+                <h2 class="font-display text-base sm:text-lg font-bold text-white">Cable Cross-Section Explorer</h2>
+              </div>
+              <span id="viz-std-badge" class="px-2.5 py-1 rounded-md bg-sol-red/40 border border-sol-red text-amber-200 font-mono text-[11px] font-semibold">
+                IS 7098 (Part 1)
+              </span>
+            </div>
+
+            <!-- 4 Construction Switcher Pills -->
+            <div class="grid grid-cols-2 gap-2" role="tablist" aria-label="Cable Constructions">
+              <button
+                type="button"
+                data-viz="lt-xlpe"
+                onclick="selectCableConstruction('lt-xlpe')"
+                class="viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-sol-red text-white border border-sol-amber/50 transition-all"
+              >
+                1. 3.5C LT XLPE Armoured
+              </button>
+              <button
+                type="button"
+                data-viz="ab-cable"
+                onclick="selectCableConstruction('ab-cable')"
+                class="viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-obsidian-800 text-slate-300 border border-white/10 hover:border-white/25 transition-all"
+              >
+                2. Aerial Bunched (AB)
+              </button>
+              <button
+                type="button"
+                data-viz="acsr-conductor"
+                onclick="selectCableConstruction('acsr-conductor')"
+                class="viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-obsidian-800 text-slate-300 border border-white/10 hover:border-white/25 transition-all"
+              >
+                3. ACSR / AAAC Conductor
+              </button>
+              <button
+                type="button"
+                data-viz="solar-dc"
+                onclick="selectCableConstruction('solar-dc')"
+                class="viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-obsidian-800 text-slate-300 border border-white/10 hover:border-white/25 transition-all"
+              >
+                4. Solar DC &amp; Screened
+              </button>
+            </div>
+
+            <!-- Interactive SVG Cross-Section Canvas -->
+            <div class="relative rounded-xl bg-obsidian-950 border border-white/10 p-4 flex flex-col items-center">
+              <svg id="cable-svg-canvas" class="w-56 h-56 sm:w-64 sm:h-64" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Populated dynamically by JS for each of the 4 constructions -->
+              </svg>
+              <p class="text-[11px] text-slate-400 mt-1 text-center">
+                Hover or tap any concentric layer to inspect material &amp; thermal specs
+              </p>
+            </div>
+
+            <!-- Interactive Layer Selector Buttons -->
+            <div id="viz-layer-pills" class="flex flex-wrap gap-1.5">
+              <!-- Populated dynamically -->
+            </div>
+
+            <!-- Engineering Readout Panel -->
+            <div class="rounded-xl bg-obsidian-950/90 border border-sol-amber/30 p-3.5 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span id="viz-layer-name" class="text-xs sm:text-sm font-bold text-sol-amber">01. Compacted Stranded Conductor Core</span>
+                <span id="viz-layer-temp" class="text-[11px] font-mono px-2 py-0.5 rounded bg-white/10 text-emerald-300">90°C Cont. / 250°C SC</span>
+              </div>
+              <p id="viz-layer-material" class="text-xs text-slate-200 font-medium">
+                Material: H2/H4 Grade EC Aluminium or Electrolytic Annealed Copper (IS 8130)
+              </p>
+              <p id="viz-layer-detail" class="text-[11px] text-slate-400 leading-relaxed">
+                Sector-shaped compacted multi-wire strands engineered to minimize overall cable diameter and AC resistance losses.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. TRUST, COMPLIANCE & UTILITY EMPANELMENT STRIP
+  ====================================================================== -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center">
+        <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-lg bg-sol-red text-white font-display font-extrabold text-xs flex items-center justify-center shrink-0">ISO</div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">ISO 9001:2015</div>
+            <div class="text-[10.5px] text-slate-500">Quality Management</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-lg bg-obsidian-900 text-sol-amber font-display font-extrabold text-[11px] flex items-center justify-center shrink-0">IEEMA</div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">IEEMA Member</div>
+            <div class="text-[10.5px] text-slate-500">Registered Manufacturer</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-lg bg-sol-amber/20 text-sol-amberDark font-display font-extrabold text-xs flex items-center justify-center shrink-0">BIS</div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">BIS / ISI Mark</div>
+            <div class="text-[10.5px] text-slate-500">IS 7098, 1554, 14255, 398</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-lg bg-emerald-600/15 text-emerald-700 font-display font-extrabold text-[11px] flex items-center justify-center shrink-0">PSU</div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">DISCOM Empanelled</div>
+            <div class="text-[10.5px] text-slate-500">MPMKVVCL, WBSEDCL &amp; more</div>
+          </div>
+        </div>
+
+        <div class="col-span-2 md:col-span-1 flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-lg bg-blue-600/15 text-blue-700 font-display font-extrabold text-[11px] flex items-center justify-center shrink-0">LAB</div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">NABL-Aligned QC</div>
+            <div class="text-[10.5px] text-slate-500">IS 8130 &amp; IS 10810 Lab</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. FULL 10-PRODUCT FILTERABLE TECHNICAL CATALOG
+  ====================================================================== -->
+  <section id="products" class="py-16 sm:py-20 bg-sol-slate border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Search Bar -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-red bg-sol-red/10 px-3 py-1 rounded-full">
+            Enterprise Technical Catalog
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+            Power Cables, Telecom Cables &amp; Conductors
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base max-w-2xl mt-2">
+            Engineered to Indian &amp; International Standards. Filter by product family, inspect complete construction datasheets, or add multiple lines directly to your RFQ Bag.
+          </p>
+        </div>
+
+        <div class="w-full lg:w-80">
+          <label for="product-search" class="sr-only">Search catalog</label>
+          <div class="relative">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+            </svg>
+            <input
+              id="product-search"
+              type="text"
+              placeholder="Search IS 7098, AB Cable, ACSR, Solar..."
+              oninput="renderProducts()"
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sol-red focus:border-sol-red"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-8" role="tablist" aria-label="Product Categories">
+        <button
+          type="button"
+          data-category="all"
+          onclick="setCategory('all')"
+          class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-sol-red text-white shadow-sm"
+        >
+          All Products (10)
+        </button>
+        <button
+          type="button"
+          data-category="copper"
+          onclick="setCategory('copper')"
+          class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-sol-red hover:text-sol-red"
+        >
+          Copper Cables (4)
+        </button>
+        <button
+          type="button"
+          data-category="aluminium-cable"
+          onclick="setCategory('aluminium-cable')"
+          class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-sol-red hover:text-sol-red"
+        >
+          Aluminium Cables (3)
+        </button>
+        <button
+          type="button"
+          data-category="conductor"
+          onclick="setCategory('conductor')"
+          class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-sol-red hover:text-sol-red"
+        >
+          Aluminium Conductors (3)
+        </button>
+      </div>
+
+      <!-- 10-Product Grid -->
+      <div id="products-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <!-- Empty Filter State -->
+      <div id="products-empty" class="hidden text-center py-14 bg-white rounded-2xl border border-slate-200">
+        <p class="text-base font-bold text-slate-900">No matching cables or conductors found</p>
+        <p class="text-sm text-slate-500 mt-1">Clear your search filter or view all 10 manufactured products.</p>
+        <button type="button" onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-sol-red text-white text-sm font-semibold hover:bg-sol-maroon">
+          Reset Catalog Filters
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. INTERACTIVE CABLE SIZING & AMPACITY ESTIMATOR (ENGINEERING UTILITY)
+  ====================================================================== -->
+  <section id="sizing-tool" class="py-16 sm:py-20 bg-white border-b border-slate-200 blueprint-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-red bg-sol-red/10 px-3 py-1 rounded-full">
+          Engineering Selection Utility
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          Interactive Cable Sizing &amp; Ampacity Estimator
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base max-w-2xl mt-2">
+          Quickly size 1.1 kV XLPE Armoured Power Cables per <strong class="text-slate-900">IS 7098 (Part 1)</strong> based on load current, phase configuration, installation medium, and voltage drop limits.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left 7 Cols: Input Controls -->
+        <div class="lg:col-span-7 bg-sol-slate rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6 shadow-enterprise">
+          <div class="grid sm:grid-cols-3 gap-4">
+            <!-- Conductor Material -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">1. Conductor Metal</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  id="calc-mat-al"
+                  onclick="setCalcOption('material', 'aluminium')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all"
+                >
+                  Aluminium
+                </button>
+                <button
+                  type="button"
+                  id="calc-mat-cu"
+                  onclick="setCalcOption('material', 'copper')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all"
+                >
+                  Copper
+                </button>
+              </div>
+            </div>
+
+            <!-- Phase / Core Configuration -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">2. System Phase</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  id="calc-phase-3"
+                  onclick="setCalcOption('phase', 'three')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all"
+                >
+                  3-Phase (415V)
+                </button>
+                <button
+                  type="button"
+                  id="calc-phase-1"
+                  onclick="setCalcOption('phase', 'single')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all"
+                >
+                  1-Phase (230V)
+                </button>
+              </div>
+            </div>
+
+            <!-- Installation Medium -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">3. Installation</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  id="calc-inst-ground"
+                  onclick="setCalcOption('install', 'ground')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all"
+                >
+                  In Ground
+                </button>
+                <button
+                  type="button"
+                  id="calc-inst-air"
+                  onclick="setCalcOption('install', 'air')"
+                  class="py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all"
+                >
+                  In Air / Tray
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Load Current Slider + Numeric Input -->
+          <div class="pt-2 border-t border-slate-200/80">
+            <div class="flex items-center justify-between gap-4 mb-2">
+              <label for="calc-current-range" class="text-xs font-bold uppercase tracking-wider text-slate-700">
+                4. Connected Load Current (Amperes)
+              </label>
+              <div class="flex items-center gap-1.5">
+                <input
+                  id="calc-current-input"
+                  type="number"
+                  min="10"
+                  max="600"
+                  value="160"
+                  oninput="syncCurrentFromInput(this.value)"
+                  class="w-24 px-3 py-1.5 rounded-lg border border-slate-300 bg-white font-mono text-sm font-bold text-sol-red text-right focus:outline-none focus:ring-2 focus:ring-sol-red"
+                />
+                <span class="text-xs font-bold text-slate-600">Amps</span>
+              </div>
+            </div>
+            <input
+              id="calc-current-range"
+              type="range"
+              min="10"
+              max="600"
+              step="5"
+              value="160"
+              oninput="syncCurrentFromSlider(this.value)"
+              class="w-full accent-[#8B1A1A] cursor-pointer"
+            />
+            <div class="flex justify-between text-[11px] font-mono text-slate-400 mt-1">
+              <span>10 A</span>
+              <span>150 A</span>
+              <span>300 A</span>
+              <span>450 A</span>
+              <span>600 A</span>
+            </div>
+          </div>
+
+          <!-- Cable Run Length -->
+          <div class="pt-2 border-t border-slate-200/80">
+            <div class="flex items-center justify-between gap-4 mb-2">
+              <label for="calc-length-range" class="text-xs font-bold uppercase tracking-wider text-slate-700">
+                5. Route / Feeder Length (Meters)
+              </label>
+              <div class="flex items-center gap-1.5">
+                <input
+                  id="calc-length-input"
+                  type="number"
+                  min="10"
+                  max="2000"
+                  value="150"
+                  oninput="syncLengthFromInput(this.value)"
+                  class="w-24 px-3 py-1.5 rounded-lg border border-slate-300 bg-white font-mono text-sm font-bold text-slate-900 text-right focus:outline-none focus:ring-2 focus:ring-sol-red"
+                />
+                <span class="text-xs font-bold text-slate-600">Meters</span>
+              </div>
+            </div>
+            <input
+              id="calc-length-range"
+              type="range"
+              min="10"
+              max="2000"
+              step="10"
+              value="150"
+              oninput="syncLengthFromSlider(this.value)"
+              class="w-full accent-[#8B1A1A] cursor-pointer"
+            />
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Engineering Output Readout Card -->
+        <div class="lg:col-span-5 bg-obsidian-950 text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-2xl border border-slate-800">
+          <div class="space-y-5">
+            <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
+              <span class="text-xs font-mono uppercase tracking-wider text-sol-amber font-semibold">Recommended Specification</span>
+              <span class="px-2.5 py-0.5 rounded bg-white/10 font-mono text-[11px] text-slate-300">IS 7098 (Part 1)</span>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-400">Recommended Cable Size &amp; Core</p>
+              <div id="calc-res-size" class="font-display text-2xl sm:text-3xl font-extrabold text-sol-amber mt-1">
+                3.5C x 95 sq.mm Aluminium
+              </div>
+              <p id="calc-res-desc" class="text-xs text-slate-300 mt-1">
+                1.1 kV XLPE Insulated, Galvanized Steel Strip Armoured Cable
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5 pt-2">
+              <div class="rounded-xl bg-obsidian-900 border border-white/10 p-3.5">
+                <div class="text-[11px] text-slate-400">Continuous Rating</div>
+                <div id="calc-res-ampacity" class="font-mono text-xl font-bold text-white mt-0.5">205 A</div>
+                <div id="calc-res-medium-note" class="text-[10px] text-emerald-400 mt-0.5">Laid in ground (30°C)</div>
+              </div>
+
+              <div class="rounded-xl bg-obsidian-900 border border-white/10 p-3.5">
+                <div class="text-[11px] text-slate-400">Est. Voltage Drop</div>
+                <div id="calc-res-vdrop" class="font-mono text-xl font-bold text-emerald-400 mt-0.5">2.18%</div>
+                <div id="calc-res-vdrop-note" class="text-[10px] text-slate-400 mt-0.5">Within 3% industrial limit</div>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-slate-400 leading-relaxed pt-1">
+              * Indicative engineering calculation at 0.85 power factor, 90°C XLPE conductor operating temp. Final selection should account for grouping derating factors.
+            </p>
+          </div>
+
+          <div class="pt-6 mt-4 border-t border-white/10">
+            <button
+              type="button"
+              onclick="addCalculatedCableToRfq()"
+              class="w-full py-3.5 px-5 rounded-xl bg-sol-amber hover:bg-sol-amberDark text-obsidian-950 font-extrabold text-sm shadow-glow-amber transition-all flex items-center justify-center gap-2"
+            >
+              <span>+ Add Recommended Cable to RFQ</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. MANUFACTURING INFRASTRUCTURE & IN-HOUSE QUALITY LAB
+  ====================================================================== -->
+  <section id="quality" class="py-16 sm:py-20 bg-obsidian-950 text-white blueprint-dark border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left 6 Cols: Kundaim IDC Goa Facility & Empanelments -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-amber bg-sol-amber/15 px-3 py-1 rounded-full">
+            Manufacturing Excellence • Goa
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white">
+            40,000 Sq. Ft. Modern Plant &amp; NABL-Aligned Testing Lab
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Operating from <strong class="text-white">Plot No. B50, Kundaim Industrial Estate, Ponda, Goa</strong> since 2010 (incorporated as <strong class="text-white">Sol Innocab Pvt. Ltd.</strong> in 2015), our facility integrates high-speed wire drawing, rigid-frame stranding, triple-layer XLPE/PVC extrusion, and galvanized steel armouring lines.
+          </p>
+
+          <!-- Corporate Governance & Empanelment Matrix -->
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-obsidian-900 border border-white/10">
+              <div class="text-xs font-mono text-sol-amber font-bold">ISO 9001:2015 &amp; IEEMA</div>
+              <h3 class="text-sm font-bold text-white mt-1">Certified Quality Systems</h3>
+              <p class="text-xs text-slate-400 mt-1">Full raw-material to finished-drum traceability aligned with IEEMA price-variation &amp; technical standards.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-obsidian-900 border border-white/10">
+              <div class="text-xs font-mono text-emerald-400 font-bold">DISCOM EMPANELLED</div>
+              <h3 class="text-sm font-bold text-white mt-1">MPMKVVCL &amp; WBSEDCL</h3>
+              <p class="text-xs text-slate-400 mt-1">Approved vendor for State Power Distribution Utilities, RDSS projects, and RITES/third-party inspections.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-obsidian-900 border border-white/10">
+              <div class="text-xs font-mono text-sol-amber font-bold">REGISTERED ENTITY</div>
+              <h3 class="text-sm font-bold text-white mt-1">CIN: U28112GA2015PTC007776</h3>
+              <p class="text-xs text-slate-400 mt-1">GSTIN: <span class="font-mono text-slate-300">30AAGCB5459H2ZS</span><br />Udyam: <span class="font-mono text-slate-300">UDYAM-GA-01-0001674</span></p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-obsidian-900 border border-white/10">
+              <div class="text-xs font-mono text-sky-400 font-bold">PRODUCTION SCALE</div>
+              <h3 class="text-sm font-bold text-white mt-1">12 Lakh Meters / Month</h3>
+              <p class="text-xs text-slate-400 mt-1">Backed by an 80+ strong team of cable engineers, extrusion operators, and BIS quality inspectors.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 6 Cols: Interactive 6-Protocol Quality Lab Inspector -->
+        <div class="lg:col-span-6">
+          <div class="bg-obsidian-900 border border-white/15 rounded-2xl p-6 sm:p-7 shadow-2xl">
+            <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
+              <div>
+                <span class="text-[11px] font-mono uppercase tracking-wider text-sol-amber font-semibold">IS 8130 &amp; IS 10810 Protocol</span>
+                <h3 class="font-display text-lg sm:text-xl font-bold text-white mt-0.5">In-House Quality Assurance Lab</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold">
+                6 Routine &amp; Type Tests
+              </span>
+            </div>
+
+            <div class="mt-5 space-y-2.5" id="lab-accordion">
+              <!-- Test 1 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(0)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">01</span>
+                    <span>Conductor DC Resistance Test (Micro-Ohmmeter)</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Precision Kelvin Double Bridge / Digital Micro-Ohmmeter measurement corrected to 20°C per <strong class="text-white">IS 8130</strong> to verify conductor purity and low I²R transmission loss.
+                </div>
+              </div>
+
+              <!-- Test 2 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(1)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">02</span>
+                    <span>High-Voltage Water Immersion &amp; Spark Test</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel hidden px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Continuous in-line high-frequency spark detection during extrusion followed by 3 kV AC / 7.2 kV DC dielectric withstand and insulation resistance testing in water tanks.
+                </div>
+              </div>
+
+              <!-- Test 3 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(2)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">03</span>
+                    <span>Tensile Strength &amp; Elongation Test (UTM)</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel hidden px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Computerized Universal Testing Machine checks Ultimate Tensile Strength (UTS) of ACSR/AAAC/AAC wires and mechanical elongation of XLPE/PVC insulation per <strong class="text-white">IS 10810</strong>.
+                </div>
+              </div>
+
+              <!-- Test 4 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(3)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">04</span>
+                    <span>Hot Set &amp; Thermal Ageing Oven Test</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel hidden px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Verifies XLPE cross-linking integrity under 200°C mechanical load (max 175% elongation, &lt;15% permanent set) and accelerated air-oven ageing endurance.
+                </div>
+              </div>
+
+              <!-- Test 5 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(4)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">05</span>
+                    <span>Oxygen &amp; Temperature Index (FRLS Verification)</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel hidden px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Confirms Limiting Oxygen Index (&gt;29%), Temperature Index (&gt;250°C), smoke density light transmittance, and HCl acid gas limits for FRLS &amp; ZHFR grades.
+                </div>
+              </div>
+
+              <!-- Test 6 -->
+              <div class="rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden">
+                <button type="button" onclick="toggleLabItem(5)" class="w-full px-4 py-3 flex items-center justify-between text-left hover:bg-white/5 transition-colors">
+                  <span class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white">
+                    <span class="w-6 h-6 rounded-md bg-sol-red text-white font-mono text-xs flex items-center justify-center">06</span>
+                    <span>Drum Length &amp; Dimensional Laser Check</span>
+                  </span>
+                  <svg class="lab-chevron w-4 h-4 text-sol-amber transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                </button>
+                <div class="lab-panel hidden px-4 pb-3.5 pt-2.5 border-t border-white/10 text-xs text-slate-300 leading-relaxed">
+                  Automated optical diameter gauging, profile projector wall-thickness checks, and calibrated sequential meter marking on every finished cable drum.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. INDUSTRIES SERVED, TECHNICAL INSIGHTS & GOA CAREERS
+  ====================================================================== -->
+  <section id="industries" class="py-16 sm:py-20 bg-sol-slate border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <!-- 4 Industry Sector Cards -->
+      <div>
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-red bg-sol-red/10 px-3 py-1 rounded-full">
+            Sector Applications
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+            Industries &amp; Infrastructure Verticals Served
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sol-red/10 text-sol-red flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">Power Utilities &amp; State DISCOMs</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              IS 14255 Aerial Bunched Cables, ACSR/AAAC/AAC overhead conductors, and LT/HT XLPE feeders for RDSS &amp; state grid upgrades.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sol-amber/15 text-sol-amberDark flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z" /></svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">Telecom &amp; Copper Networks</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              Al-Mylar &amp; copper-braid screened multi-pair telecom cables, tower power feeders, and earthing conductors for zero-EMI reliability.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" /></svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">Industrial EPC &amp; Infrastructure</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              Heavy-duty armoured power cables &amp; 2C–61C FRLS/ZHFR control cables for manufacturing plants, ports, refineries, and metro rail.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600/10 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" /></svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900">Solar &amp; Renewable Energy Parks</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              EN 50618 electron-beam cross-linked 1.5 kV DC solar cables and 33 kV XLPE evacuation cables built for 25+ year outdoor endurance.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Insights & Goa Careers Hub -->
+      <div id="insights" class="pt-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-red bg-sol-red/10 px-3 py-1 rounded-full">
+              Engineering Knowledge &amp; Talent
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2.5">
+              Technical Insights &amp; Careers at Goa Plant
+            </h2>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl bg-white border border-slate-200 shadow-xs self-start">
+            <button
+              type="button"
+              id="tab-insights-btn"
+              onclick="switchHubTab('insights')"
+              class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-sol-red text-white transition-all"
+            >
+              Technical Articles (3)
+            </button>
+            <button
+              type="button"
+              id="tab-careers-btn"
+              onclick="switchHubTab('careers')"
+              class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all"
+            >
+              Careers in Goa (3)
+            </button>
+          </div>
+        </div>
+
+        <!-- Technical Articles Grid -->
+        <div id="panel-insights" class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-500 mb-3">
+                <span class="font-bold text-sol-red">IS 7098 vs IS 1554</span>
+                <span>5 MIN READ</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 leading-snug">
+                XLPE vs. PVC Insulation in 1.1 kV Industrial Power Distribution
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Comparing continuous conductor temperature ratings (90°C vs 70°C), short-circuit withstand (250°C vs 160°C), and ampacity gains per square millimeter.
+              </p>
+            </div>
+            <button type="button" onclick="openArticleModal(0)" class="mt-5 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-sol-red hover:text-sol-maroon">
+              <span>Read Full Engineering Note</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-500 mb-3">
+                <span class="font-bold text-sol-red">IS 398 PART 2 &amp; 4</span>
+                <span>4 MIN READ</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 leading-snug">
+                Choosing ACSR vs. AAAC Conductors for Coastal &amp; High-Humidity Grids
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Why homogeneous Aluminium-Magnesium-Silicon alloy (AAAC) prevents galvanic steel-core corrosion in coastal Goa, Konkan, and Western India corridors.
+              </p>
+            </div>
+            <button type="button" onclick="openArticleModal(1)" class="mt-5 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-sol-red hover:text-sol-maroon">
+              <span>Read Full Engineering Note</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise hover:shadow-enterprise-hover transition-all">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-500 mb-3">
+                <span class="font-bold text-sol-red">IEEMA &amp; DISCOM TENDERS</span>
+                <span>6 MIN READ</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 leading-snug">
+                Understanding Price Variation (PV) Clauses &amp; IS Compliance in DISCOM Tenders
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">
+                How IEEMA base-date metal indices (EC Grade Aluminium &amp; Copper Wire Rods) govern transparent PV billing for State Electricity Board rate contracts.
+              </p>
+            </div>
+            <button type="button" onclick="openArticleModal(2)" class="mt-5 inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-sol-red hover:text-sol-maroon">
+              <span>Read Full Engineering Note</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </article>
+        </div>
+
+        <!-- Careers Grid -->
+        <div id="panel-careers" class="hidden grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise">
+            <div>
+              <span class="inline-block text-[11px] font-mono font-bold px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-700">KUNDAIM IDC, GOA • FULL-TIME</span>
+              <h3 class="font-display text-lg font-bold text-slate-900 mt-3">Quality Assurance Engineer (IS 10810 / IS 8130)</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                Lead routine &amp; type testing in our Goa lab, calibrate HV/UTM instruments, and manage RITES &amp; State DISCOM pre-dispatch inspections.
+              </p>
+            </div>
+            <button type="button" onclick="openCareerModal('Quality Assurance Engineer (IS 10810 / IS 8130)')" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold transition-colors">
+              Quick Apply
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise">
+            <div>
+              <span class="inline-block text-[11px] font-mono font-bold px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-700">KUNDAIM IDC, GOA • FULL-TIME</span>
+              <h3 class="font-display text-lg font-bold text-slate-900 mt-3">Extrusion &amp; Stranding Line Supervisor</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                Manage shift operations across XLPE/PVC sheathing lines, rigid-frame stranding, and steel wire armouring machines to sustain 12L m/month output.
+              </p>
+            </div>
+            <button type="button" onclick="openCareerModal('Extrusion & Stranding Line Supervisor')" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold transition-colors">
+              Quick Apply
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise">
+            <div>
+              <span class="inline-block text-[11px] font-mono font-bold px-2.5 py-1 rounded bg-blue-500/10 text-blue-700">GOA / PAN-INDIA • FULL-TIME</span>
+              <h3 class="font-display text-lg font-bold text-slate-900 mt-3">Institutional Tender &amp; DISCOM Sales Executive</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                Drive PSU utility tenders, EPC vendor empanelment, and IEEMA price-variation documentation across Western &amp; Central India.
+              </p>
+            </div>
+            <button type="button" onclick="openCareerModal('Institutional Tender & DISCOM Sales Executive')" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold transition-colors">
+              Quick Apply
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       9. ENTERPRISE MULTI-ITEM BOQ / RFQ BUILDER & PLANT CONTACT
+  ====================================================================== -->
+  <section id="rfq-builder" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="inline-block text-xs font-mono font-bold uppercase tracking-widest text-sol-red bg-sol-red/10 px-3 py-1 rounded-full">
+          Direct Factory Estimation Desk
+        </span>
+        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          Enterprise Multi-Item BOQ &amp; RFQ Builder
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base max-w-2xl mt-2">
+          Configure multiple cable or conductor items with core count, sq.mm size, and meterage, then dispatch directly to <strong class="text-slate-900">sales@solcables.com</strong> or WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 8 Cols: BOQ Line Items & Buyer Form -->
+        <div class="lg:col-span-8 bg-sol-slate rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6 shadow-enterprise">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+            <h3 class="font-display text-lg font-bold text-slate-900">1. Required Cable &amp; Conductor Schedule</h3>
+            <button
+              type="button"
+              onclick="addRfqLineItem()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+              <span>+ Add BOQ Line</span>
+            </button>
+          </div>
+
+          <div id="rfq-items-container" class="space-y-4">
+            <!-- Rendered by JS -->
+          </div>
+
+          <!-- Buyer & Delivery Details -->
+          <div class="pt-4 border-t border-slate-200">
+            <h3 class="font-display text-lg font-bold text-slate-900 mb-4">2. Organization &amp; Delivery Destination</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="rfq-company" class="block text-xs font-bold text-slate-700 mb-1">Company / Utility Name *</label>
+                <input id="rfq-company" type="text" placeholder="e.g., MPMKVVCL / Sterling EPC Pvt. Ltd." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+
+              <div>
+                <label for="rfq-contact-name" class="block text-xs font-bold text-slate-700 mb-1">Contact Person &amp; Designation *</label>
+                <input id="rfq-contact-name" type="text" placeholder="e.g., A. Kulkarni, Head of Procurement" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+
+              <div>
+                <label for="rfq-phone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                <input id="rfq-phone" type="tel" placeholder="+91 98XXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+
+              <div>
+                <label for="rfq-email" class="block text-xs font-bold text-slate-700 mb-1">Official Email Address *</label>
+                <input id="rfq-email" type="email" placeholder="procurement@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+
+              <div>
+                <label for="rfq-state" class="block text-xs font-bold text-slate-700 mb-1">Delivery State / Site Location</label>
+                <input id="rfq-state" type="text" placeholder="e.g., Bhopal, Madhya Pradesh / Goa / Maharashtra" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+
+              <div>
+                <label for="rfq-gstin" class="block text-xs font-bold text-slate-700 mb-1">GSTIN / Tender or PO Reference</label>
+                <input id="rfq-gstin" type="text" placeholder="Optional GSTIN or Tender Ref No." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-sol-red" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Instant Dispatch Action Buttons -->
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onclick="submitRfqEmail()"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+              <span>Send RFQ via Email (sales@solcables.com)</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="submitRfqWhatsApp()"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Send RFQ on WhatsApp (+91 86687 97981)</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="copyRfqToClipboard()"
+              class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-900 text-xs sm:text-sm font-semibold transition-all"
+            >
+              <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" /></svg>
+              <span>Copy Formatted BOQ to Clipboard</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right 4 Cols: Corporate & Manufacturing Plant Card -->
+        <div id="contact" class="lg:col-span-4 space-y-6">
+          <div class="bg-obsidian-950 text-white rounded-2xl p-6 sm:p-7 shadow-2xl border border-slate-800 space-y-5">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-wider text-sol-amber font-semibold">Registered Office &amp; Works</span>
+              <h3 class="font-display text-xl font-bold mt-1">Sol Innocab Pvt. Ltd.</h3>
+              <div class="mt-2 space-y-0.5 text-[11px] font-mono text-slate-400">
+                <p>CIN: U28112GA2015PTC007776</p>
+                <p>GSTIN: 30AAGCB5459H2ZS</p>
+                <p>Udyam: UDYAM-GA-01-0001674</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 text-sm border-t border-white/10 pt-4">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-sol-amber shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <div>
+                  <p class="font-semibold text-white">Goa Manufacturing Facility</p>
+                  <p class="text-slate-300 text-xs leading-relaxed mt-0.5">
+                    Plot No. B50, Kundaim Industrial Estate (IDC),<br />
+                    Kundaim, Ponda, South Goa - 403115, India
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-sol-amber shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+                <div>
+                  <p class="font-semibold text-white">Direct Sales &amp; WhatsApp Desk</p>
+                  <a href="tel:+918668797981" class="text-slate-300 hover:text-sol-amber text-xs block mt-0.5">+91 86687 97981</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-sol-amber shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+                <div>
+                  <p class="font-semibold text-white">Corporate &amp; Tender Emails</p>
+                  <a href="mailto:sales@solcables.com" class="text-slate-300 hover:text-sol-amber text-xs block mt-0.5">sales@solcables.com</a>
+                  <a href="mailto:info@solcables.com" class="text-slate-300 hover:text-sol-amber text-xs block mt-0.5">info@solcables.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-white/10">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Plot+B50+Kundaim+Industrial+Estate+Ponda+Goa+403115"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors"
+              >
+                <svg class="w-4 h-4 text-sol-amber" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" /></svg>
+                <span>Locate Kundaim IDC Plant on Map</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       10. ENTERPRISE CORPORATE FOOTER
+  ====================================================================== -->
+  <footer class="bg-obsidian-950 text-slate-300 border-t border-white/10">
+    <div class="h-1.5 w-full bg-gradient-to-r from-sol-red via-sol-amber to-sol-red"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="md:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="60" height="60" rx="8" fill="#8B1A1A"/>
+              <path d="M13 54C13 33.5 27.5 18 47 18" stroke="#F2921D" stroke-width="4.6" stroke-linecap="round"/>
+              <circle cx="49.5" cy="18" r="3.2" stroke="#F2921D" stroke-width="2" fill="#8B1A1A"/>
+              <path d="M22.5 54C22.5 38.8 33.2 27.5 47 27.5" stroke="#F6AD49" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="49.2" cy="27.5" r="2.6" stroke="#F6AD49" stroke-width="1.8" fill="#8B1A1A"/>
+              <path d="M31.5 54C31.5 44 38.5 36.5 47 36.5" stroke="#FBBF24" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="48.8" cy="36.5" r="2.1" stroke="#FBBF24" stroke-width="1.6" fill="#8B1A1A"/>
+            </svg>
+            <div>
+              <div class="font-display text-xl font-extrabold text-white tracking-tight leading-none">SOL CABLES</div>
+              <div class="text-xs text-sol-amber font-semibold mt-1">Sol Innocab Pvt. Ltd.</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            ISO 9001:2015 certified &amp; IEEMA-member manufacturer of Copper Power/Control Cables, Aluminium XLPE/AB Cables, and ACSR/AAAC/AAC Conductors serving State DISCOMs, Telecom, and EPC infrastructure across India.
+          </p>
+        </div>
+
+        <!-- Product Divisions -->
+        <div class="md:col-span-3 space-y-2.5">
+          <h4 class="text-xs font-mono font-bold text-sol-amber uppercase tracking-wider">Product Divisions</h4>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="#products" onclick="setCategory('copper')" class="hover:text-sol-amber transition-colors">Copper XLPE &amp; Control Cables</a></li>
+            <li><a href="#products" onclick="setCategory('copper')" class="hover:text-sol-amber transition-colors">Solar DC &amp; Screened Telecom Cables</a></li>
+            <li><a href="#products" onclick="setCategory('aluminium-cable')" class="hover:text-sol-amber transition-colors">Aerial Bunched (AB) Cables (IS 14255)</a></li>
+            <li><a href="#products" onclick="setCategory('aluminium-cable')" class="hover:text-sol-amber transition-colors">LT/HT Aluminium XLPE Cables</a></li>
+            <li><a href="#products" onclick="setCategory('conductor')" class="hover:text-sol-amber transition-colors">ACSR, AAAC &amp; AAC Conductors</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="md:col-span-2 space-y-2.5">
+          <h4 class="text-xs font-mono font-bold text-sol-amber uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="#sizing-tool" class="hover:text-sol-amber transition-colors">Ampacity Calculator</a></li>
+            <li><a href="#quality" class="hover:text-sol-amber transition-colors">In-House QA Lab</a></li>
+            <li><a href="#industries" class="hover:text-sol-amber transition-colors">DISCOM Empanelments</a></li>
+            <li><a href="#insights" class="hover:text-sol-amber transition-colors">Insights &amp; Careers</a></li>
+            <li><a href="#rfq-builder" class="hover:text-sol-amber transition-colors">Bulk RFQ Builder</a></li>
+          </ul>
+        </div>
+
+        <!-- Corporate Credentials -->
+        <div class="md:col-span-3 space-y-2 text-xs">
+          <h4 class="text-xs font-mono font-bold text-sol-amber uppercase tracking-wider">Corporate Credentials</h4>
+          <p class="text-slate-300">Plot No. B50, Kundaim Industrial Estate (IDC), Kundaim, Ponda, South Goa - 403115</p>
+          <p class="font-mono text-[11px] text-slate-400">CIN: U28112GA2015PTC007776</p>
+          <p class="font-mono text-[11px] text-slate-400">GSTIN: 30AAGCB5459H2ZS</p>
+          <p class="text-slate-300">Tel: <a href="tel:+918668797981" class="text-white hover:text-sol-amber font-semibold">+91 86687 97981</a></p>
+          <p class="text-slate-300">Email: <a href="mailto:info@solcables.com" class="text-white hover:text-sol-amber">info@solcables.com</a></p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© 2026 Sol Innocab Pvt. Ltd. (SOL Cables). All Rights Reserved.</p>
+        <p class="font-mono text-[11px]">ISO 9001:2015 • IEEMA Member • BIS / ISI Compliant</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       11. MODALS, SLIDE-OVER RFQ DRAWER & TOAST
+  ====================================================================== -->
+
+  <!-- Full Technical Datasheet Modal -->
+  <div id="spec-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="p-6 border-b border-slate-200 flex items-start justify-between gap-4 sticky top-0 bg-white z-10">
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="modal-spec-std" class="text-xs font-mono font-bold text-sol-red bg-sol-red/10 px-2.5 py-0.5 rounded">IS STANDARD</span>
+            <span class="text-[11px] font-mono text-slate-500">SOL INNOCAB PVT. LTD. • TECHNICAL DATASHEET</span>
+          </div>
+          <h3 id="modal-spec-title" class="font-display text-xl font-extrabold text-slate-900 mt-1.5">Product Title</h3>
+        </div>
+        <button type="button" onclick="closeSpecModal()" class="no-print p-2 rounded-lg text-slate-400 hover:text-slate-900 hover:bg-slate-100" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <p id="modal-spec-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+
+        <!-- Construction Breakdown Pills -->
+        <div id="modal-construction-box" class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+          <p class="text-xs font-mono font-bold uppercase tracking-wider text-sol-red">Layer-by-Layer Construction</p>
+          <p id="modal-construction-text" class="text-xs text-slate-700 leading-relaxed"></p>
+        </div>
+
+        <!-- Specification Table -->
+        <div class="rounded-xl border border-slate-200 overflow-hidden">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <tbody id="modal-spec-table" class="divide-y divide-slate-200">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Quick Size Selector before adding to RFQ -->
+        <div class="no-print p-4 rounded-xl bg-sol-red/5 border border-sol-red/20 grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="modal-size-select" class="block text-[11px] font-bold text-slate-700 mb-1">Select Core / Size for RFQ</label>
+            <select id="modal-size-select" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-sol-red">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div>
+            <label for="modal-qty-input" class="block text-[11px] font-bold text-slate-700 mb-1">Required Length (Meters)</label>
+            <input id="modal-qty-input" type="number" min="100" step="100" value="1000" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs font-mono font-bold focus:outline-none focus:ring-2 focus:ring-sol-red" />
+          </div>
+        </div>
+
+        <div class="no-print flex flex-wrap items-center justify-between gap-3 pt-2">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50"
+          >
+            <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" /></svg>
+            <span>Print / Save Datasheet</span>
+          </button>
+
+          <div class="flex items-center gap-2.5">
+            <button type="button" onclick="closeSpecModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50">
+              Close
+            </button>
+            <button
+              id="modal-add-rfq-btn"
+              type="button"
+              class="px-5 py-2.5 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs sm:text-sm font-bold shadow-sm"
+            >
+              + Add to RFQ Bag
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical Article & Career Quick-Apply Modal -->
+  <div id="info-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="p-6 border-b border-slate-100 flex items-start justify-between gap-4">
+        <div>
+          <span id="info-modal-tag" class="inline-block text-xs font-mono font-bold uppercase tracking-wider text-sol-red bg-sol-red/10 px-2.5 py-0.5 rounded">TAG</span>
+          <h3 id="info-modal-title" class="font-display text-xl font-extrabold text-slate-900 mt-1.5">Title</h3>
+        </div>
+        <button type="button" onclick="closeInfoModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-900 hover:bg-slate-100" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="info-modal-body" class="p-6 space-y-4 text-sm text-slate-700 leading-relaxed">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over RFQ Bag Drawer -->
+  <div id="rfq-drawer" class="fixed inset-0 z-50 hidden justify-end bg-black/60 backdrop-blur-xs">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl">
+      <div class="p-5 border-b border-slate-200 flex items-center justify-between bg-obsidian-950 text-white">
+        <div>
+          <h3 class="font-display text-lg font-extrabold">RFQ Schedule Bag</h3>
+          <p class="text-xs text-slate-400">Sol Innocab Pvt. Ltd. • Bulk Estimation</p>
+        </div>
+        <button type="button" onclick="toggleRfqDrawer(false)" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/10" aria-label="Close drawer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <div id="drawer-items-list" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Synced with RFQ state -->
+      </div>
+
+      <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-2.5">
+        <a
+          href="#rfq-builder"
+          onclick="toggleRfqDrawer(false)"
+          class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-sm font-bold shadow-sm"
+        >
+          <span>Complete &amp; Dispatch RFQ</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 px-4 py-3 rounded-xl bg-obsidian-950 text-white text-xs sm:text-sm font-medium shadow-2xl border border-sol-amber/40">
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+    <span id="toast-message">Action completed</span>
+  </div>
+
+  <!-- =====================================================================
+       12. INTERACTIVE DATA & ENGINEERING LOGIC
+  ====================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // A. HERO INTERACTIVE CABLE CROSS-SECTION CONSTRUCTIONS
+    // -----------------------------------------------------------------------
+    const CABLE_CONSTRUCTIONS = {
+      'lt-xlpe': {
+        std: 'IS 7098 (Part 1)',
+        layers: [
+          {
+            id: 'sheath',
+            name: '05. Extruded FRLS / UV PVC Outer Sheath',
+            temp: '90°C Max Rated',
+            material: 'Material: Extruded PVC Type ST2 / FRLS Compound (LOI >29%)',
+            detail: 'Provides mechanical abrasion resistance, moisture sealing, and flame-retardant protection for underground trenches or cable trays.'
+          },
+          {
+            id: 'armour',
+            name: '04. Galvanized Steel Strip / Wire Armour',
+            temp: 'IS 3975 Compliant',
+            material: 'Material: Hot-Dip Galvanized Mild Steel Flat Strip / Round Wire',
+            detail: 'Protects internal cores against heavy mechanical crushing loads, rodent damage, and earth-fault return currents.'
+          },
+          {
+            id: 'bedding',
+            name: '03. Extruded PVC Inner Bedding & Fillers',
+            temp: 'Non-Hygroscopic',
+            material: 'Material: Extruded Thermoplastic PVC Type ST2 Inner Sheath',
+            detail: 'Cushions the insulated cores from armour pressure and provides a uniform circular bedding profile.'
+          },
+          {
+            id: 'insulation',
+            name: '02. Cross-Linked Polyethylene (XLPE) Insulation',
+            temp: '90°C Cont. / 250°C SC',
+            material: 'Material: Thermosetting Cross-Linked Polyethylene (Red, Yellow, Blue, Black)',
+            detail: 'High dielectric strength, superior thermal overload endurance, and low dielectric loss compared to conventional PVC.'
+          },
+          {
+            id: 'conductor',
+            name: '01. 3.5-Core Compacted Stranded Conductor',
+            temp: 'IS 8130 Class 2',
+            material: 'Material: H2/H4 Grade EC Aluminium or Electrolytic Annealed Copper',
+            detail: 'Three full-size phase sector cores plus a reduced neutral core compacted to minimize overall cable diameter.'
+          }
+        ],
+        svg: `
+          <circle class="cable-layer" onclick="selectVizLayer(0)" onmouseover="selectVizLayer(0)" cx="130" cy="130" r="114" fill="#18181B" stroke="#64748B" stroke-width="3"/>
+          <circle class="cable-layer" onclick="selectVizLayer(1)" onmouseover="selectVizLayer(1)" cx="130" cy="130" r="99" fill="#334155" stroke="#CBD5E1" stroke-width="5" stroke-dasharray="10 4"/>
+          <circle class="cable-layer" onclick="selectVizLayer(2)" onmouseover="selectVizLayer(2)" cx="130" cy="130" r="85" fill="#475569" stroke="#94A3B8" stroke-width="2"/>
+          <!-- 3 Phase Cores + 1 Reduced Neutral -->
+          <g class="cable-layer" onclick="selectVizLayer(3)" onmouseover="selectVizLayer(3)">
+            <circle cx="130" cy="84" r="30" fill="#DC2626" stroke="#FCA5A5" stroke-width="1.5"/>
+            <circle cx="88" cy="150" r="30" fill="#EAB308" stroke="#FDE047" stroke-width="1.5"/>
+            <circle cx="172" cy="150" r="30" fill="#2563EB" stroke="#93C5FD" stroke-width="1.5"/>
+            <circle cx="130" cy="184" r="19" fill="#0F172A" stroke="#94A3B8" stroke-width="1.5"/>
+          </g>
+          <g class="cable-layer" onclick="selectVizLayer(4)" onmouseover="selectVizLayer(4)">
+            <circle cx="130" cy="84" r="20" fill="#F2921D"/>
+            <circle cx="88" cy="150" r="20" fill="#F2921D"/>
+            <circle cx="172" cy="150" r="20" fill="#F2921D"/>
+            <circle cx="130" cy="184" r="12" fill="#F2921D"/>
+          </g>
+        `
+      },
+      'ab-cable': {
+        std: 'IS 14255',
+        layers: [
+          {
+            id: 'messenger',
+            name: '03. High-Tensile AAAC Messenger Core',
+            temp: 'IS 398 Part 4 Alloy',
+            material: 'Material: Heat-Treated Aluminium-Magnesium-Silicon Alloy (7-Strand)',
+            detail: 'Supports the entire mechanical span tension of the overhead bundle while serving as the neutral return conductor.'
+          },
+          {
+            id: 'xlpe',
+            name: '02. Carbon-Black UV Stabilized XLPE Insulation',
+            temp: '90°C Outdoor Rated',
+            material: 'Material: Weather-Resistant Black XLPE with Longitudinal Ridge Identification',
+            detail: 'Prevents phase-to-phase arcing, tree-branch faults, and unauthorized hooking theft in DISCOM distribution lines.'
+          },
+          {
+            id: 'phases',
+            name: '01. 3 Phase + 1 Street-Lighting EC Aluminium Cores',
+            temp: 'IS 8130 H2/H4 Grade',
+            material: 'Material: Compacted Circular Stranded EC Grade Aluminium',
+            detail: 'Three insulated phase conductors and one street-lighting core helically twisted around the central AAAC messenger.'
+          }
+        ],
+        svg: `
+          <!-- Central Messenger -->
+          <g class="cable-layer" onclick="selectVizLayer(0)" onmouseover="selectVizLayer(0)">
+            <circle cx="130" cy="130" r="28" fill="#64748B" stroke="#E2E8F0" stroke-width="2"/>
+            <circle cx="130" cy="130" r="8" fill="#CBD5E1"/>
+            <circle cx="130" cy="113" r="7" fill="#CBD5E1"/>
+            <circle cx="130" cy="147" r="7" fill="#CBD5E1"/>
+            <circle cx="115" cy="121" r="7" fill="#CBD5E1"/>
+            <circle cx="145" cy="121" r="7" fill="#CBD5E1"/>
+            <circle cx="115" cy="139" r="7" fill="#CBD5E1"/>
+            <circle cx="145" cy="139" r="7" fill="#CBD5E1"/>
+          </g>
+          <!-- 3 Phase XLPE Jackets + Streetlight -->
+          <g class="cable-layer" onclick="selectVizLayer(1)" onmouseover="selectVizLayer(1)">
+            <circle cx="130" cy="64" r="34" fill="#18181B" stroke="#F2921D" stroke-width="2"/>
+            <circle cx="72" cy="162" r="34" fill="#18181B" stroke="#F2921D" stroke-width="2"/>
+            <circle cx="188" cy="162" r="34" fill="#18181B" stroke="#F2921D" stroke-width="2"/>
+            <circle cx="130" cy="196" r="21" fill="#18181B" stroke="#38BDF8" stroke-width="2"/>
+          </g>
+          <!-- Aluminium Phase Conductors -->
+          <g class="cable-layer" onclick="selectVizLayer(2)" onmouseover="selectVizLayer(2)">
+            <circle cx="130" cy="64" r="21" fill="#E2E8F0"/>
+            <circle cx="72" cy="162" r="21" fill="#E2E8F0"/>
+            <circle cx="188" cy="162" r="21" fill="#E2E8F0"/>
+            <circle cx="130" cy="196" r="12" fill="#E2E8F0"/>
+          </g>
+        `
+      },
+      'acsr-conductor': {
+        std: 'IS 398 (Part 2 & 4)',
+        layers: [
+          {
+            id: 'outer-al',
+            name: '02. Outer EC-Grade Aluminium Strands',
+            temp: 'Min. 61% IACS',
+            material: 'Material: Hard-Drawn Electrolytic Grade Aluminium Wires (IS 398)',
+            detail: 'Carries primary high-voltage transmission current with low electrical resistance and optimal corona performance.'
+          },
+          {
+            id: 'steel-core',
+            name: '01. Galvanized High-Tensile Steel Core',
+            temp: 'High UTS Load Core',
+            material: 'Material: Hot-Dip Galvanized Steel Core (7-Wire / 19-Wire) or Al-Mg-Si Alloy (AAAC)',
+            detail: 'Provides high Ultimate Tensile Strength (UTS) for long river crossings and EHV/HV transmission tower spans.'
+          }
+        ],
+        svg: `
+          <!-- Outer Aluminium Layer -->
+          <g class="cable-layer" onclick="selectVizLayer(0)" onmouseover="selectVizLayer(0)">
+            <circle cx="130" cy="130" r="105" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+            <circle cx="130" cy="48" r="18" fill="#E2E8F0"/>
+            <circle cx="171" cy="59" r="18" fill="#E2E8F0"/>
+            <circle cx="201" cy="89" r="18" fill="#E2E8F0"/>
+            <circle cx="212" cy="130" r="18" fill="#E2E8F0"/>
+            <circle cx="201" cy="171" r="18" fill="#E2E8F0"/>
+            <circle cx="171" cy="201" r="18" fill="#E2E8F0"/>
+            <circle cx="130" cy="212" r="18" fill="#E2E8F0"/>
+            <circle cx="89" cy="201" r="18" fill="#E2E8F0"/>
+            <circle cx="59" cy="171" r="18" fill="#E2E8F0"/>
+            <circle cx="48" cy="130" r="18" fill="#E2E8F0"/>
+            <circle cx="59" cy="89" r="18" fill="#E2E8F0"/>
+            <circle cx="89" cy="59" r="18" fill="#E2E8F0"/>
+          </g>
+          <!-- Inner Galvanized Steel Core -->
+          <g class="cable-layer" onclick="selectVizLayer(1)" onmouseover="selectVizLayer(1)">
+            <circle cx="130" cy="130" r="56" fill="#334155" stroke="#F2921D" stroke-width="2.5"/>
+            <circle cx="130" cy="130" r="15" fill="#F2921D"/>
+            <circle cx="130" cy="98" r="15" fill="#F2921D"/>
+            <circle cx="130" cy="162" r="15" fill="#F2921D"/>
+            <circle cx="102" cy="114" r="15" fill="#F2921D"/>
+            <circle cx="158" cy="114" r="15" fill="#F2921D"/>
+            <circle cx="102" cy="146" r="15" fill="#F2921D"/>
+            <circle cx="158" cy="146" r="15" fill="#F2921D"/>
+          </g>
+        `
+      },
+      'solar-dc': {
+        std: 'EN 50618 / TUV',
+        layers: [
+          {
+            id: 'outer-uv',
+            name: '04. Electron-Beam Cross-Linked UV Outer Jacket',
+            temp: '-40°C to +120°C',
+            material: 'Material: Halogen-Free, Flame-Retardant, Ozone & UV-Resistant Elastomer',
+            detail: 'Engineered for 25+ years of direct rooftop and utility-scale solar park exposure without cracking.'
+          },
+          {
+            id: 'screen',
+            name: '03. Al-Mylar EMI Screen / Inner XLPO Layer',
+            temp: '1.5 kV DC Rated',
+            material: 'Material: Dual-Layer Cross-Linked Polyolefin (XLPO) + Metallic Drain Screen',
+            detail: 'Provides double-insulated Class II electrical safety and electromagnetic noise immunity.'
+          },
+          {
+            id: 'tinned-cu',
+            name: '01. Class 5 Flexible Tinned Copper Conductor',
+            temp: 'IEC 60228 Class 5',
+            material: 'Material: Fine-Stranded Electrolytic Tinned Annealed Copper',
+            detail: 'Tin coating prevents copper oxidation in humid outdoor junction boxes and MC4 connector terminations.'
+          }
+        ],
+        svg: `
+          <circle class="cable-layer" onclick="selectVizLayer(0)" onmouseover="selectVizLayer(0)" cx="130" cy="130" r="110" fill="#8B1A1A" stroke="#F2921D" stroke-width="3"/>
+          <circle class="cable-layer" onclick="selectVizLayer(1)" onmouseover="selectVizLayer(1)" cx="130" cy="130" r="82" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3"/>
+          <g class="cable-layer" onclick="selectVizLayer(2)" onmouseover="selectVizLayer(2)">
+            <circle cx="130" cy="130" r="54" fill="#CBD5E1" stroke="#475569" stroke-width="2"/>
+            <circle cx="130" cy="130" r="14" fill="#F8FAFC"/>
+            <circle cx="130" cy="100" r="13" fill="#F8FAFC"/>
+            <circle cx="130" cy="160" r="13" fill="#F8FAFC"/>
+            <circle cx="104" cy="115" r="13" fill="#F8FAFC"/>
+            <circle cx="156" cy="115" r="13" fill="#F8FAFC"/>
+            <circle cx="104" cy="145" r="13" fill="#F8FAFC"/>
+            <circle cx="156" cy="145" r="13" fill="#F8FAFC"/>
+          </g>
+        `
+      }
+    };
+
+    let activeVizKey = 'lt-xlpe';
+
+    function selectCableConstruction(key) {
+      activeVizKey = key;
+      const data = CABLE_CONSTRUCTIONS[key];
+      if (!data) return;
+
+      document.getElementById('viz-std-badge').textContent = data.std;
+      document.getElementById('cable-svg-canvas').innerHTML = data.svg;
+
+      // Update tabs
+      document.querySelectorAll('.viz-tab').forEach(btn => {
+        const isSelected = btn.getAttribute('data-viz') === key;
+        btn.className = isSelected
+          ? 'viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-sol-red text-white border border-sol-amber/50 transition-all'
+          : 'viz-tab text-left px-3 py-2 rounded-xl text-xs font-semibold bg-obsidian-800 text-slate-300 border border-white/10 hover:border-white/25 transition-all';
+      });
+
+      // Render layer pills
+      const pillBox = document.getElementById('viz-layer-pills');
+      pillBox.innerHTML = data.layers.map((layer, idx) => `
+        <button
+          type="button"
+          onclick="selectVizLayer(${idx})"
+          class="viz-pill px-2.5 py-1 rounded-lg text-[11px] font-mono font-semibold border transition-all ${idx === data.layers.length - 1 ? 'bg-sol-amber text-obsidian-950 border-sol-amber' : 'bg-obsidian-800 text-slate-300 border-white/10 hover:border-sol-amber/50'}"
+        >
+          ${layer.name.split('.')[0]}
+        </button>
+      `).join('');
+
+      // Default select innermost conductor layer
+      selectVizLayer(data.layers.length - 1);
+    }
+
+    function selectVizLayer(idx) {
+      const data = CABLE_CONSTRUCTIONS[activeVizKey];
+      if (!data || !data.layers[idx]) return;
+      const layer = data.layers[idx];
+
+      document.getElementById('viz-layer-name').textContent = layer.name;
+      document.getElementById('viz-layer-temp').textContent = layer.temp;
+      document.getElementById('viz-layer-material').textContent = layer.material;
+      document.getElementById('viz-layer-detail').textContent = layer.detail;
+
+      document.querySelectorAll('.viz-pill').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'viz-pill px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold border bg-sol-amber text-obsidian-950 border-sol-amber transition-all'
+          : 'viz-pill px-2.5 py-1 rounded-lg text-[11px] font-mono font-semibold border bg-obsidian-800 text-slate-300 border-white/10 hover:border-sol-amber/50 transition-all';
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // B. FULL 10-PRODUCT TECHNICAL CATALOG DATA
+    // -----------------------------------------------------------------------
+    const PRODUCTS = [
+      {
+        id: 'cu-xlpe-power',
+        category: 'copper',
+        categoryLabel: 'Copper Cables',
+        name: 'Copper XLPE Armoured & Unarmoured Power Cables',
+        standard: 'IS 7098 (Part 1)',
+        voltage: '1.1 kV',
+        sizeRange: '1.5 to 630 sq.mm (1C to 4C / 3.5C)',
+        tags: ['Class 2 Stranded Copper', '90°C XLPE', 'Galvanized Steel Armour'],
+        summary: 'High-conductivity Class 2 annealed stranded copper power cables with thermosetting XLPE insulation and galvanized steel armouring for industrial feeders.',
+        construction: 'Class 2 Electrolytic Annealed Stranded Copper → Extruded XLPE Insulation → PVC Type ST2 Inner Bedding → Galvanized Steel Wire/Strip Armour → Extruded FRLS/PVC Outer Sheath.',
+        sizeOptions: ['3.5C x 50 sq.mm', '3.5C x 95 sq.mm', '3.5C x 185 sq.mm', '4C x 25 sq.mm', '4C x 70 sq.mm', '1C x 300 sq.mm'],
+        specs: {
+          'Applicable Standard': 'IS 7098 (Part 1), IEC 60502-1',
+          'Voltage Rating': '650 / 1100 V (1.1 kV)',
+          'Conductor': 'Class 2 Annealed Stranded Electrolytic Copper (IS 8130)',
+          'Core & Size Range': '1C to 4C / 3.5C | 1.5 sq.mm to 630 sq.mm',
+          'Max Operating Temp.': '90°C Continuous | 250°C Short-Circuit (5 sec)',
+          'Armouring': 'Galvanized Steel Round Wire / Flat Strip (IS 3975)',
+          'Outer Sheath': 'Extruded PVC ST2 / FRLS / ZHFR Compound'
+        }
+      },
+      {
+        id: 'cu-pvc-control',
+        category: 'copper',
+        categoryLabel: 'Copper Cables',
+        name: 'Copper PVC Control & Instrumentation Screened Cables',
+        standard: 'IS 1554 (Part 1)',
+        voltage: '1.1 kV',
+        sizeRange: '0.5 to 2.5 sq.mm (2C to 61C)',
+        tags: ['Al-Mylar & Cu Braid Shield', '2C to 61C', 'SCADA / PLC Control'],
+        summary: 'Multi-core copper control and instrumentation cables with individual/overall Al-Mylar and copper braid shielding for interference-free industrial automation.',
+        construction: 'Solid/Stranded Annealed Bare or Tinned Copper → PVC/PE Insulation → Individual & Overall Al-Mylar Tape + Copper Braid Shield → Galvanized Armour → FRLS PVC Sheath.',
+        sizeOptions: ['4C x 1.5 sq.mm', '7C x 1.5 sq.mm', '12C x 1.5 sq.mm', '24C x 1.5 sq.mm', '4C x 2.5 sq.mm', '12C x 2.5 sq.mm'],
+        specs: {
+          'Applicable Standard': 'IS 1554 (Part 1), BS 5308 (Part 1 & 2)',
+          'Voltage Rating': '1100 V AC',
+          'Conductor': 'Solid / Stranded Annealed Bare or Tinned Copper (0.5 to 2.5 sq.mm)',
+          'Core Configuration': '2 Cores to 61 Cores (Numbered / Color Coded)',
+          'Screening': 'Individual & Overall Al-Mylar Tape + Tinned Copper Braid Shielding',
+          'Applications': 'Substation relay panels, PLC/SCADA loops & process instrumentation'
+        }
+      },
+      {
+        id: 'cu-frls-wires',
+        category: 'copper',
+        categoryLabel: 'Copper Cables',
+        name: 'FR / FRLS / ZHFR Industrial & Building Wires',
+        standard: 'IS 694',
+        voltage: '1100 V',
+        sizeRange: '0.75 to 50 sq.mm (Class 5 Flexible)',
+        tags: ['Class 5 Flexible Cu', 'Oxygen Index >29%', 'ZHFR / FRLS'],
+        summary: 'Multi-strand Class 5 flexible electrolytic copper wires with high-oxygen-index flame-retardant low-smoke insulation for switchgear panels and commercial buildings.',
+        construction: 'Class 5 Fine-Drawn Bunched Electrolytic Copper → High-Insulation-Resistance FR / FRLS / ZHFR Compound.',
+        sizeOptions: ['1.5 sq.mm (90m/180m Coil)', '2.5 sq.mm (90m/180m Coil)', '4.0 sq.mm', '6.0 sq.mm', '16 sq.mm', '35 sq.mm'],
+        specs: {
+          'Applicable Standard': 'IS 694:2010',
+          'Voltage Grade': '1100 V AC',
+          'Conductor': 'Class 5 Flexible Electrolytic Grade Annealed Copper (IS 8130)',
+          'Size Range': '0.75 sq.mm to 50 sq.mm',
+          'Fire Safety Rating': 'Limiting Oxygen Index >29% | Temp Index >250°C | Low Smoke Density',
+          'Standard Packaging': '90 m / 180 m Project Coils & 500 m Drums'
+        }
+      },
+      {
+        id: 'cu-solar-dc',
+        category: 'copper',
+        categoryLabel: 'Copper Cables',
+        name: 'Solar DC Photovoltaic & Telecom Cables',
+        standard: 'EN 50618 / TUV',
+        voltage: '1.5 kV DC',
+        sizeRange: '4 sq.mm, 6 sq.mm, 10 sq.mm & Multi-Pair Telecom',
+        tags: ['1.5 kV DC', 'Tinned Copper', 'E-Beam UV Resistant'],
+        summary: 'Electron-beam cross-linked tinned copper solar DC cables and telecom distribution cables engineered for 25+ years of outdoor UV and ozone endurance.',
+        construction: 'Class 5 Flexible Tinned Copper → Dual-Layer Cross-Linked Polyolefin (XLPO) → Electron-Beam Cured UV & Ozone Resistant Outer Sheath.',
+        sizeOptions: ['1C x 4 sq.mm Solar DC (Red/Black)', '1C x 6 sq.mm Solar DC (Red/Black)', '1C x 10 sq.mm Solar DC', '10 Pair x 0.5mm Telecom Cable'],
+        specs: {
+          'Applicable Standards': 'EN 50618, IEC 62930, TUV 2 PfG 1169 / TEC Telecom Specs',
+          'Rated Voltage': '1.5 kV DC (1.8 kV DC Max) / 1.0 kV AC',
+          'Conductor': 'Class 5 Fine-Stranded Electrolytic Tinned Copper',
+          'Operating Temp.': '-40°C to +120°C Max Conductor Temperature',
+          'Durability': 'Electron-Beam Cross-Linked, UV, Ozone, Hydrolysis & Ammonia Resistant'
+        }
+      },
+      {
+        id: 'al-xlpe-power',
+        category: 'aluminium-cable',
+        categoryLabel: 'Aluminium Cables',
+        name: 'Aluminium XLPE Armoured LT/HT Power Cables',
+        standard: 'IS 7098 (Part 1 & 2)',
+        voltage: '1.1 kV to 33 kV',
+        sizeRange: '16 to 1000 sq.mm (1C to 4C / 3.5C)',
+        tags: ['H2/H4 EC Aluminium', '1.1 kV to 33 kV', 'DISCOM & EPC Grade'],
+        summary: 'Heavy-duty H2/H4 grade EC aluminium XLPE armoured cables engineered for utility underground distribution, substations, and industrial main feeders.',
+        construction: 'H2/H4 Grade Compacted EC Aluminium → Triple-Layer XLPE Insulation (with Semi-Con Screens for HT) → PVC Bedding → Galvanized Steel Armour → PVC/FRLS Sheath.',
+        sizeOptions: ['3.5C x 70 sq.mm (1.1 kV)', '3.5C x 120 sq.mm (1.1 kV)', '3.5C x 185 sq.mm (1.1 kV)', '3.5C x 300 sq.mm (1.1 kV)', '3C x 185 sq.mm (11 kV HT)', '3C x 300 sq.mm (33 kV HT)'],
+        specs: {
+          'Applicable Standards': 'IS 7098 (Part 1 — 1.1 kV) & IS 7098 (Part 2 — 3.3 kV to 33 kV)',
+          'Conductor Material': 'H2 / H4 Grade EC Aluminium (IS 8130)',
+          'Size & Core Range': '16 sq.mm to 1000 sq.mm (1C, 2C, 3C, 3.5C, 4C)',
+          'Insulation': 'Cross-Linked Polyethylene (XLPE — 90°C Continuous)',
+          'Armouring': 'Galvanized Steel Flat Strip / Round Wire (Non-Magnetic Al Wire for 1C)'
+        }
+      },
+      {
+        id: 'al-ab-cable',
+        category: 'aluminium-cable',
+        categoryLabel: 'Aluminium Cables',
+        name: 'Aerial Bunched (AB) Overhead Power Cables',
+        standard: 'IS 14255',
+        voltage: '1.1 kV & 11 kV',
+        sizeRange: '16 to 150 sq.mm (3C + SL + AAAC Messenger)',
+        tags: ['IS 14255 DISCOM', 'UV Black XLPE', 'AAAC Messenger'],
+        summary: 'Weather-resistant carbon-black XLPE insulated aluminium phase and street-light cores twisted around a high-tensile insulated/bare AAAC messenger.',
+        construction: 'Compacted EC Aluminium Phase & Street-Light Cores + High-Tensile AAAC Messenger → UV-Stabilized Carbon-Black XLPE Insulation.',
+        sizeOptions: ['3C x 25 + 1C x 16 + 1C x 25 Messenger', '3C x 35 + 1C x 16 + 1C x 25 Messenger', '3C x 50 + 1C x 16 + 1C x 35 Messenger', '3C x 95 + 1C x 16 + 1C x 70 Messenger'],
+        specs: {
+          'Applicable Standard': 'IS 14255:1995 (Aerial Bunched Cables)',
+          'Voltage Grade': '1.1 kV LT & 11 kV HT Overhead Distribution',
+          'Phase & SL Conductors': 'H2/H4 Grade Compacted EC Aluminium (16 to 150 sq.mm)',
+          'Messenger Wire': 'High-Tensile Heat-Treated AAAC (Bare or XLPE Insulated)',
+          'Insulation': 'Weather-Resistant Carbon-Black UV-Stabilized XLPE',
+          'Utility Advantage': 'Eliminates hooking theft, phase clashing & coastal tree-contact faults'
+        }
+      },
+      {
+        id: 'al-pvc-heavy',
+        category: 'aluminium-cable',
+        categoryLabel: 'Aluminium Cables',
+        name: 'Aluminium PVC Heavy-Duty Industrial Cables',
+        standard: 'IS 1554 (Part 1)',
+        voltage: '1.1 kV',
+        sizeRange: '10 to 630 sq.mm (2C to 4C)',
+        tags: ['IS 1554 Part 1', 'Steel Strip/Wire Armour', 'Heavy-Duty PVC'],
+        summary: 'Economical heavy-duty PVC insulated and galvanized steel strip/round wire armoured aluminium power cables for general industrial & commercial wiring.',
+        construction: 'Solid/Stranded EC Aluminium Conductor → Extruded PVC Type A Insulation → PVC Inner Sheath → Galvanized Steel Strip/Wire Armour → Black PVC ST1 Outer Sheath.',
+        sizeOptions: ['2C x 16 sq.mm', '4C x 16 sq.mm', '4C x 25 sq.mm', '3.5C x 50 sq.mm', '3.5C x 120 sq.mm'],
+        specs: {
+          'Applicable Standard': 'IS 1554 (Part 1)',
+          'Voltage Rating': '650 / 1100 V (1.1 kV)',
+          'Conductor': 'Solid (up to 10 sq.mm) / Sector Stranded EC Aluminium (IS 8130)',
+          'Core Range': '2 Cores to 4 Cores (including 3.5 Core)',
+          'Armouring': 'Galvanized Steel Strip (>10 sq.mm) or Galvanized Round Steel Wire'
+        }
+      },
+      {
+        id: 'cond-acsr',
+        category: 'conductor',
+        categoryLabel: 'Aluminium Conductors',
+        name: 'ACSR Conductors (Aluminium Conductor Steel Reinforced)',
+        standard: 'IS 398 (Part 2)',
+        voltage: '11 kV to 400 kV Lines',
+        sizeRange: 'Weasel, Rabbit, Raccoon, Dog, Wolf, Panther, Zebra',
+        tags: ['IS 398 Part 2', 'High-Tensile Steel Core', 'Long-Span EHV/HV'],
+        summary: 'Concentric-lay composite overhead conductors pairing high-purity EC aluminium strands over a galvanized high-tensile steel core for long transmission spans.',
+        construction: 'Central Hot-Dip Galvanized High-Tensile Steel Core (1, 7, or 19 wires) → Concentric Layers of Hard-Drawn EC Grade Aluminium Strands.',
+        sizeOptions: ['ACSR Weasel (30 sq.mm)', 'ACSR Rabbit (50 sq.mm)', 'ACSR Raccoon (80 sq.mm)', 'ACSR Dog (100 sq.mm)', 'ACSR Panther (200 sq.mm)', 'ACSR Zebra (420 sq.mm)'],
+        specs: {
+          'Applicable Standard': 'IS 398 (Part 2):1996, BS 215 (Part 2)',
+          'Outer Strands': 'Hard-Drawn Electrolytic Grade Aluminium (Min. 61% IACS)',
+          'Inner Core': 'Hot-Dip Galvanized High-Tensile Steel Core (IS 398)',
+          'Standard Code Names': 'Squirrel, Weasel, Ferret, Rabbit, Mink, Raccoon, Dog, Wolf, Panther, Zebra',
+          'Applications': '11 kV to 400 kV overhead transmission lines & river crossings'
+        }
+      },
+      {
+        id: 'cond-aaac',
+        category: 'conductor',
+        categoryLabel: 'Aluminium Conductors',
+        name: 'AAAC Conductors (All Aluminium Alloy Conductors)',
+        standard: 'IS 398 (Part 4)',
+        voltage: '11 kV to 132 kV Lines',
+        sizeRange: '15 to 525 sq.mm (7 to 61 Strands)',
+        tags: ['IS 398 Part 4', 'Al-Mg-Si Alloy', 'Coastal Corrosion-Proof'],
+        summary: 'Homogeneous Aluminium-Magnesium-Silicon alloy conductors delivering high tensile-to-weight ratio and superior corrosion resistance in coastal grids.',
+        construction: 'Concentric Layers of Heat-Treated Aluminium-Magnesium-Silicon (Al-Mg-Si) High-Strength Alloy Wires.',
+        sizeOptions: ['AAAC 34 sq.mm (Weasel Eq.)', 'AAAC 55 sq.mm (Rabbit Eq.)', 'AAAC 80 sq.mm (Raccoon Eq.)', 'AAAC 100 sq.mm (Dog Eq.)', 'AAAC 232 sq.mm (Panther Eq.)'],
+        specs: {
+          'Applicable Standard': 'IS 398 (Part 4):1994, IEC 61089',
+          'Alloy Composition': 'Heat-Treated Al-Mg-Si Alloy (High strength & conductivity)',
+          'Stranding': '7, 19, 37, and 61 Concentric Strands',
+          'Key Advantage': 'Zero bi-metallic galvanic corrosion in coastal & industrial zones',
+          'Ampacity': 'Up to 15–20% higher current rating & lower sag than equivalent ACSR'
+        }
+      },
+      {
+        id: 'cond-aac',
+        category: 'conductor',
+        categoryLabel: 'Aluminium Conductors',
+        name: 'AAC Conductors (All Aluminium Conductors)',
+        standard: 'IS 398 (Part 1)',
+        voltage: 'LV / MV Distribution',
+        sizeRange: '7 to 61 Strands (Ant, Wasp, Hornet, Butterfly)',
+        tags: ['IS 398 Part 1', 'Hard-Drawn EC Aluminium', 'Urban Distribution'],
+        summary: 'Concentric stranded hard-drawn EC-grade aluminium conductors offering maximum electrical conductivity for short-span urban distribution networks.',
+        construction: '7, 19, 37, or 61 Concentrically Stranded Hard-Drawn Electrolytic Grade Aluminium Wires.',
+        sizeOptions: ['AAC Ant (50 sq.mm)', 'AAC Fly (60 sq.mm)', 'AAC Wasp (100 sq.mm)', 'AAC Hornet (150 sq.mm)', 'AAC Butterfly (300 sq.mm)'],
+        specs: {
+          'Applicable Standard': 'IS 398 (Part 1):1996, IEC 61089',
+          'Conductor Material': 'Hard-Drawn Electrolytic Grade Aluminium (Min. 61% IACS)',
+          'Stranding': '7, 19, 37, and 61 Strands',
+          'Standard Code Names': 'Gnat, Ant, Fly, Wasp, Hornet, Chafer, Cockroach, Butterfly',
+          'Applications': 'Short-span urban overhead lines & substation busbar connections'
+        }
+      }
+    ];
+
+    let activeCategory = 'all';
+
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      const emptyState = document.getElementById('products-empty');
+      const query = document.getElementById('product-search').value.trim().toLowerCase();
+
+      const filtered = PRODUCTS.filter(p => {
+        const matchesCat = activeCategory === 'all' || p.category === activeCategory;
+        const searchable = `${p.name} ${p.standard} ${p.voltage} ${p.sizeRange} ${p.tags.join(' ')} ${p.summary}`.toLowerCase();
+        return matchesCat && (!query || searchable.includes(query));
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(product => `
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between shadow-enterprise hover:shadow-enterprise-hover transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-sol-red/10 text-sol-red">
+                ${product.categoryLabel}
+              </span>
+              <span class="text-[11px] font-mono font-bold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-md border border-slate-200/80">
+                ${product.standard}
+              </span>
+            </div>
+
+            <h3 class="font-display text-lg font-extrabold text-slate-900 leading-snug">
+              ${product.name}
+            </h3>
+
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              ${product.summary}
+            </p>
+
+            <!-- Application / Feature Tags -->
+            <div class="flex flex-wrap gap-1.5 mt-3.5">
+              ${product.tags.map(tag => `
+                <span class="text-[10.5px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-700">
+                  ${tag}
+                </span>
+              `).join('')}
+            </div>
+
+            <!-- Voltage & Size Summary -->
+            <div class="mt-4 pt-3.5 border-t border-slate-100 space-y-1.5 text-xs">
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-slate-500">Voltage / Rating:</span>
+                <span class="font-mono font-semibold text-slate-900 text-right">${product.voltage}</span>
+              </div>
+              <div class="flex items-start justify-between gap-2">
+                <span class="text-slate-500">Size Range:</span>
+                <span class="font-semibold text-slate-900 text-right">${product.sizeRange}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Action Buttons -->
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2.5">
+            <button
+              type="button"
+              onclick="openSpecModal('${product.id}')"
+              class="flex-1 py-2.5 px-3 rounded-xl border border-slate-300 hover:border-slate-900 text-slate-900 text-xs font-bold transition-colors"
+            >
+              View Full Spec Sheet
+            </button>
+            <button
+              type="button"
+              onclick="quickAddProductToRfq('${product.id}')"
+              class="flex-1 py-2.5 px-3 rounded-xl bg-sol-red hover:bg-sol-maroon text-white text-xs font-bold shadow-xs transition-colors"
+            >
+              + Add to RFQ
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setCategory(category) {
+      activeCategory = category;
+      document.querySelectorAll('.cat-tab').forEach(btn => {
+        const isMatch = btn.getAttribute('data-category') === category;
+        btn.className = isMatch
+          ? 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-sol-red text-white shadow-sm'
+          : 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-slate-700 border border-slate-200 hover:border-sol-red hover:text-sol-red';
+      });
+      renderProducts();
+    }
+
+    function resetFilters() {
+      document.getElementById('product-search').value = '';
+      setCategory('all');
+    }
+
+    // -----------------------------------------------------------------------
+    // C. INTERACTIVE CABLE SIZING & AMPACITY ESTIMATOR (IS 7098 PART 1)
+    // -----------------------------------------------------------------------
+    const AMPACITY_TABLE = [
+      { sqmm: 16,  alGround: 66,  alAir: 68,  cuGround: 85,  cuAir: 89,  rAl: 1.91,  rCu: 1.15 },
+      { sqmm: 25,  alGround: 86,  alAir: 91,  cuGround: 110, cuAir: 118, rAl: 1.20,  rCu: 0.727 },
+      { sqmm: 35,  alGround: 104, alAir: 112, cuGround: 133, cuAir: 145, rAl: 0.868, rCu: 0.524 },
+      { sqmm: 50,  alGround: 123, alAir: 136, cuGround: 158, cuAir: 176, rAl: 0.641, rCu: 0.387 },
+      { sqmm: 70,  alGround: 151, alAir: 171, cuGround: 194, cuAir: 221, rAl: 0.443, rCu: 0.268 },
+      { sqmm: 95,  alGround: 182, alAir: 209, cuGround: 233, cuAir: 270, rAl: 0.320, rCu: 0.193 },
+      { sqmm: 120, alGround: 208, alAir: 243, cuGround: 266, cuAir: 313, rAl: 0.253, rCu: 0.153 },
+      { sqmm: 150, alGround: 235, alAir: 278, cuGround: 300, cuAir: 357, rAl: 0.206, rCu: 0.124 },
+      { sqmm: 185, alGround: 267, alAir: 320, cuGround: 340, cuAir: 410, rAl: 0.164, rCu: 0.0991 },
+      { sqmm: 240, alGround: 311, alAir: 378, cuGround: 394, cuAir: 482, rAl: 0.125, rCu: 0.0754 },
+      { sqmm: 300, alGround: 352, alAir: 433, cuGround: 444, cuAir: 550, rAl: 0.100, rCu: 0.0601 },
+      { sqmm: 400, alGround: 403, alAir: 503, cuGround: 505, cuAir: 635, rAl: 0.0778, rCu: 0.0470 },
+      { sqmm: 500, alGround: 455, alAir: 575, cuGround: 565, cuAir: 715, rAl: 0.0605, rCu: 0.0366 },
+      { sqmm: 630, alGround: 515, alAir: 655, cuGround: 635, cuAir: 805, rAl: 0.0469, rCu: 0.0283 }
+    ];
+
+    let calcState = {
+      material: 'aluminium',
+      phase: 'three',
+      install: 'ground',
+      current: 160,
+      length: 150
+    };
+
+    let lastRecommendedCable = {
+      productName: 'Aluminium XLPE Armoured LT/HT Power Cables (IS 7098 Part 1 & 2)',
+      specSize: '3.5C x 95 sq.mm',
+      quantity: '150'
+    };
+
+    function setCalcOption(key, val) {
+      calcState[key] = val;
+
+      // Update button styles
+      if (key === 'material') {
+        document.getElementById('calc-mat-al').className = val === 'aluminium'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+        document.getElementById('calc-mat-cu').className = val === 'copper'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+      } else if (key === 'phase') {
+        document.getElementById('calc-phase-3').className = val === 'three'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+        document.getElementById('calc-phase-1').className = val === 'single'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+      } else if (key === 'install') {
+        document.getElementById('calc-inst-ground').className = val === 'ground'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+        document.getElementById('calc-inst-air').className = val === 'air'
+          ? 'py-2.5 px-3 rounded-xl text-xs font-bold bg-sol-red text-white shadow-xs transition-all'
+          : 'py-2.5 px-3 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-300 hover:border-sol-red transition-all';
+      }
+
+      recalculateCableSize();
+    }
+
+    function syncCurrentFromSlider(val) {
+      calcState.current = Math.max(10, Math.min(600, Number(val) || 10));
+      document.getElementById('calc-current-input').value = calcState.current;
+      recalculateCableSize();
+    }
+
+    function syncCurrentFromInput(val) {
+      const clamped = Math.max(10, Math.min(600, Number(val) || 10));
+      calcState.current = clamped;
+      document.getElementById('calc-current-range').value = clamped;
+      recalculateCableSize();
+    }
+
+    function syncLengthFromSlider(val) {
+      calcState.length = Math.max(10, Math.min(2000, Number(val) || 10));
+      document.getElementById('calc-length-input').value = calcState.length;
+      recalculateCableSize();
+    }
+
+    function syncLengthFromInput(val) {
+      const clamped = Math.max(10, Math.min(2000, Number(val) || 10));
+      calcState.length = clamped;
+      document.getElementById('calc-length-range').value = clamped;
+      recalculateCableSize();
+    }
+
+    function recalculateCableSize() {
+      const { material, phase, install, current, length } = calcState;
+      const key = material === 'aluminium'
+        ? (install === 'ground' ? 'alGround' : 'alAir')
+        : (install === 'ground' ? 'cuGround' : 'cuAir');
+
+      // Single phase slightly higher rating (~1.12x) due to 2 loaded cores vs 3
+      const phaseFactor = phase === 'single' ? 1.12 : 1.0;
+
+      let chosen = AMPACITY_TABLE[AMPACITY_TABLE.length - 1];
+      for (const row of AMPACITY_TABLE) {
+        if (row[key] * phaseFactor >= current) {
+          chosen = row;
+          break;
+        }
+      }
+
+      const ratedAmps = Math.round(chosen[key] * phaseFactor);
+      const r20 = material === 'aluminium' ? chosen.rAl : chosen.rCu;
+      // Conductor resistance at ~75°C operating load
+      const rOp = r20 * 1.22;
+      const kFactor = phase === 'three' ? 1.732 : 2.0;
+      const sysVoltage = phase === 'three' ? 415 : 230;
+      const vDropVolts = (kFactor * current * rOp * (length / 1000) * 0.85);
+      const vDropPct = ((vDropVolts / sysVoltage) * 100).toFixed(2);
+
+      const coreLabel = phase === 'three' ? (chosen.sqmm >= 25 ? '3.5C' : '4C') : '2C';
+      const metalTitle = material === 'aluminium' ? 'Aluminium' : 'Copper';
+
+      document.getElementById('calc-res-size').textContent = `${coreLabel} x ${chosen.sqmm} sq.mm ${metalTitle}`;
+      document.getElementById('calc-res-desc').textContent = `1.1 kV XLPE Insulated, Galvanized Steel Armoured ${metalTitle} Cable`;
+      document.getElementById('calc-res-ampacity').textContent = `${ratedAmps} A`;
+      document.getElementById('calc-res-medium-note').textContent = install === 'ground' ? 'Laid in ground (30°C)' : 'In air / cable tray (40°C)';
+
+      const vdropEl = document.getElementById('calc-res-vdrop');
+      const vdropNote = document.getElementById('calc-res-vdrop-note');
+      vdropEl.textContent = `${vDropPct}%`;
+      if (parseFloat(vDropPct) <= 3.0) {
+        vdropEl.className = 'font-mono text-xl font-bold text-emerald-400 mt-0.5';
+        vdropNote.textContent = 'Within 3% industrial limit';
+      } else {
+        vdropEl.className = 'font-mono text-xl font-bold text-sol-amber mt-0.5';
+        vdropNote.textContent = 'Consider 1 size up for long run';
+      }
+
+      lastRecommendedCable = {
+        productName: material === 'aluminium'
+          ? 'Aluminium XLPE Armoured LT/HT Power Cables (IS 7098 Part 1 & 2)'
+          : 'Copper XLPE Armoured & Unarmoured Power Cables (IS 7098 Part 1)',
+        specSize: `${coreLabel} x ${chosen.sqmm} sq.mm (${current}A Load)`,
+        quantity: String(length)
+      };
+    }
+
+    function addCalculatedCableToRfq() {
+      rfqItems.push({
+        id: Date.now() + Math.random(),
+        productName: lastRecommendedCable.productName,
+        specSize: lastRecommendedCable.specSize,
+        quantity: lastRecommendedCable.quantity
+      });
+      renderRfqItems();
+      showToast(`Added ${lastRecommendedCable.specSize} (${lastRecommendedCable.quantity}m) to RFQ Bag`);
+    }
+
+    // -----------------------------------------------------------------------
+    // D. FULL DATASHEET MODAL, INSIGHTS, CAREERS & RFQ BAG LOGIC
+    // -----------------------------------------------------------------------
+    function openSpecModal(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      document.getElementById('modal-spec-std').textContent = product.standard;
+      document.getElementById('modal-spec-title').textContent = product.name;
+      document.getElementById('modal-spec-desc').textContent = product.summary;
+      document.getElementById('modal-construction-text').textContent = product.construction;
+
+      const tbody = document.getElementById('modal-spec-table');
+      tbody.innerHTML = Object.entries(product.specs).map(([key, val]) => `
+        <tr class="even:bg-slate-50/70">
+          <th class="py-2.5 px-3.5 font-semibold text-slate-900 w-2/5 bg-slate-50">${key}</th>
+          <td class="py-2.5 px-3.5 text-slate-700">${val}</td>
+        </tr>
+      `).join('');
+
+      const sizeSelect = document.getElementById('modal-size-select');
+      sizeSelect.innerHTML = product.sizeOptions.map(opt => `<option value="${opt}">${opt}</option>`).join('');
+
+      const addBtn = document.getElementById('modal-add-rfq-btn');
+      addBtn.onclick = () => {
+        const chosenSize = sizeSelect.value;
+        const chosenQty = document.getElementById('modal-qty-input').value || '1000';
+        rfqItems.push({
+          id: Date.now() + Math.random(),
+          productName: `${product.name} (${product.standard})`,
+          specSize: chosenSize,
+          quantity: chosenQty
+        });
+        renderRfqItems();
+        closeSpecModal();
+        showToast(`Added ${chosenSize} (${chosenQty}m) to RFQ Bag`);
+      };
+
+      const modal = document.getElementById('spec-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSpecModal() {
+      const modal = document.getElementById('spec-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function toggleLabItem(index) {
+      const panels = document.querySelectorAll('.lab-panel');
+      const chevrons = document.querySelectorAll('.lab-chevron');
+      panels.forEach((panel, idx) => {
+        if (idx === index) {
+          const isHidden = panel.classList.contains('hidden');
+          panel.classList.toggle('hidden', !isHidden);
+          chevrons[idx].classList.toggle('rotate-180', isHidden);
+        } else {
+          panel.classList.add('hidden');
+          chevrons[idx].classList.remove('rotate-180');
+        }
+      });
+    }
+
+    function switchHubTab(tab) {
+      const insightsBtn = document.getElementById('tab-insights-btn');
+      const careersBtn = document.getElementById('tab-careers-btn');
+      const insightsPanel = document.getElementById('panel-insights');
+      const careersPanel = document.getElementById('panel-careers');
+
+      if (tab === 'insights') {
+        insightsBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-sol-red text-white transition-all';
+        careersBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all';
+        insightsPanel.classList.remove('hidden');
+        careersPanel.classList.add('hidden');
+      } else {
+        careersBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-sol-red text-white transition-all';
+        insightsBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition-all';
+        careersPanel.classList.remove('hidden');
+        insightsPanel.classList.add('hidden');
+      }
+    }
+
+    const ARTICLES = [
+      {
+        tag: 'IS 7098 vs IS 1554 • INSULATION ENGINEERING',
+        title: 'XLPE vs. PVC Insulation in 1.1 kV Industrial Power Distribution',
+        paragraphs: [
+          'Thermosetting Cross-Linked Polyethylene (XLPE) manufactured to IS 7098 (Part 1) allows a continuous maximum conductor operating temperature of 90°C compared to 70°C for general-purpose PVC cables (IS 1554 Part 1).',
+          'During short-circuit faults, XLPE withstands up to 250°C without melting or deformation (versus 160°C for PVC), enabling higher continuous current ratings and often allowing engineers to step down one conductor cross-section size.',
+          'At Sol Innocab Pvt. Ltd., our Kundaim IDC plant manufactures both IS 7098 XLPE and IS 1554 PVC armoured cables with FRLS and ZHFR outer sheath options.'
+        ]
+      },
+      {
+        tag: 'IS 398 PART 2 & PART 4 • OVERHEAD CONDUCTORS',
+        title: 'Choosing ACSR vs. AAAC Conductors for Coastal & High-Humidity Grids',
+        paragraphs: [
+          'In coastal states such as Goa, Maharashtra, Kerala, and Gujarat, salt-laden air accelerates bi-metallic galvanic corrosion between outer aluminium strands and the galvanized steel core of conventional ACSR conductors.',
+          'All Aluminium Alloy Conductors (AAAC), manufactured to IS 398 (Part 4) using heat-treated Al-Mg-Si alloy, eliminate steel cores entirely while delivering higher strength-to-weight ratios, reduced sag, and up to 15–20% higher ampacity.',
+          'Sol Innocab Pvt. Ltd. supplies both IS 398 (Part 2) ACSR (Weasel to Zebra) and IS 398 (Part 4) AAAC conductors verified on our in-house UTM and Kelvin Double Bridge.'
+        ]
+      },
+      {
+        tag: 'IEEMA & STATE DISCOM PROCUREMENT',
+        title: 'Understanding Price Variation (PV) Clauses & IS Compliance in DISCOM Tenders',
+        paragraphs: [
+          'Because electrolytic copper and EC-grade aluminium ingots fluctuate daily on commodity exchanges, State Power Utilities (including MPMKVVCL and WBSEDCL) govern long-term rate contracts through IEEMA Price Variation (PV) formulas.',
+          'As a registered IEEMA member and ISO 9001:2015 manufacturer, Sol Innocab Pvt. Ltd. provides complete IEEMA circular documentation, base-date index calculations, and NABL-aligned Routine Test Reports (RTR) with every tender invoice.'
+        ]
+      }
+    ];
+
+    function openArticleModal(idx) {
+      const article = ARTICLES[idx];
+      if (!article) return;
+      document.getElementById('info-modal-tag').textContent = article.tag;
+      document.getElementById('info-modal-title').textContent = article.title;
+      document.getElementById('info-modal-body').innerHTML =
+        article.paragraphs.map(p => `<p>${p}</p>`).join('') +
+        `<div class="pt-4 border-t border-slate-100 flex justify-end">
+          <a href="#rfq-builder" onclick="closeInfoModal()" class="px-4 py-2.5 rounded-xl bg-sol-red text-white text-xs font-bold hover:bg-sol-maroon">
+            Request Technical Datasheet / Quote
+          </a>
+        </div>`;
+      const modal = document.getElementById('info-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openCareerModal(roleTitle) {
+      document.getElementById('info-modal-tag').textContent = 'CAREERS • KUNDAIM IDC, GOA';
+      document.getElementById('info-modal-title').textContent = roleTitle;
+      document.getElementById('info-modal-body').innerHTML = `
+        <p>Submit your resume directly to our HR &amp; Plant Operations desk at <strong>Sol Innocab Pvt. Ltd.</strong></p>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5 text-xs">
+          <p><strong>Plant Location:</strong> Plot No. B50, Kundaim Industrial Estate (IDC), Ponda, South Goa - 403115</p>
+          <p><strong>HR Email:</strong> <a href="mailto:info@solcables.com?subject=${encodeURIComponent('Application: ' + roleTitle)}" class="text-sol-red font-bold underline">info@solcables.com</a></p>
+          <p><strong>Direct Phone:</strong> +91 86687 97981</p>
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" onclick="closeInfoModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold">Close</button>
+          <a href="mailto:info@solcables.com?subject=${encodeURIComponent('Application: ' + roleTitle)}" class="px-4 py-2 rounded-xl bg-sol-red text-white text-xs font-bold hover:bg-sol-maroon">
+            Email Resume Now
+          </a>
+        </div>
+      `;
+      const modal = document.getElementById('info-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeInfoModal() {
+      const modal = document.getElementById('info-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Multi-Item RFQ State & Handlers
+    let rfqItems = [
+      {
+        id: 1,
+        productName: 'Aerial Bunched (AB) Overhead Power Cables (IS 14255)',
+        specSize: '3C x 50 + 1C x 16 + 1C x 35 Messenger',
+        quantity: '5000'
+      }
+    ];
+
+    function quickAddProductToRfq(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      rfqItems.push({
+        id: Date.now() + Math.random(),
+        productName: `${product.name} (${product.standard})`,
+        specSize: product.sizeOptions[0] || product.sizeRange,
+        quantity: '1000'
+      });
+      renderRfqItems();
+      showToast(`Added "${product.name}" to RFQ Bag`);
+    }
+
+    function addRfqLineItem() {
+      rfqItems.push({
+        id: Date.now() + Math.random(),
+        productName: 'Aluminium XLPE Armoured LT/HT Power Cables (IS 7098 Part 1 & 2)',
+        specSize: '3.5C x 185 sq.mm (1.1 kV)',
+        quantity: '2000'
+      });
+      renderRfqItems();
+    }
+
+    function removeRfqLineItem(id) {
+      if (rfqItems.length <= 1) {
+        showToast('At least one line item is required in the BOQ');
+        return;
+      }
+      rfqItems = rfqItems.filter(item => item.id !== id);
+      renderRfqItems();
+    }
+
+    function updateRfqField(id, field, value) {
+      const item = rfqItems.find(i => i.id === id);
+      if (item) {
+        item[field] = value;
+        syncDrawerAndBadge();
+      }
+    }
+
+    function renderRfqItems() {
+      const container = document.getElementById('rfq-items-container');
+      const productOptions = PRODUCTS.map(p => `${p.name} (${p.standard})`);
+
+      container.innerHTML = rfqItems.map((item, idx) => {
+        const allOpts = productOptions.includes(item.productName)
+          ? productOptions
+          : [item.productName, ...productOptions];
+
+        return `
+          <div class="p-4 rounded-xl bg-white border border-slate-200 space-y-3 shadow-2xs">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-sol-red">BOQ LINE #0${idx + 1}</span>
+              <button type="button" onclick="removeRfqLineItem(${item.id})" class="text-xs font-semibold text-slate-400 hover:text-red-600 transition-colors">
+                Remove
+              </button>
+            </div>
+
+            <div class="grid sm:grid-cols-12 gap-3">
+              <div class="sm:col-span-6">
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Cable / Conductor Product</label>
+                <select
+                  onchange="updateRfqField(${item.id}, 'productName', this.value)"
+                  class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-sol-red"
+                >
+                  ${allOpts.map(opt => `<option value="${opt}" ${opt === item.productName ? 'selected' : ''}>${opt}</option>`).join('')}
+                </select>
+              </div>
+
+              <div class="sm:col-span-4">
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Core x Sq.mm / Code Name</label>
+                <input
+                  type="text"
+                  value="${item.specSize}"
+                  oninput="updateRfqField(${item.id}, 'specSize', this.value)"
+                  placeholder="e.g., 3.5C x 185 sq.mm / Dog"
+                  class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sol-red"
+                />
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="block text-[11px] font-bold text-slate-600 mb-1">Qty (Meters)</label>
+                <input
+                  type="number"
+                  min="100"
+                  step="100"
+                  value="${item.quantity}"
+                  oninput="updateRfqField(${item.id}, 'quantity', this.value)"
+                  class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm font-mono font-bold focus:outline-none focus:ring-2 focus:ring-sol-red"
+                />
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      syncDrawerAndBadge();
+    }
+
+    function syncDrawerAndBadge() {
+      document.getElementById('nav-rfq-count').textContent = rfqItems.length;
+      const drawerList = document.getElementById('drawer-items-list');
+      drawerList.innerHTML = rfqItems.map((item, idx) => `
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-3">
+          <div>
+            <span class="text-[10px] font-mono font-bold text-sol-red">BOQ #0${idx + 1}</span>
+            <p class="text-xs font-bold text-slate-900 mt-0.5">${item.productName}</p>
+            <p class="text-xs text-slate-600 mt-1">Size: <strong>${item.specSize || 'TBD'}</strong> • Qty: <strong>${item.quantity || '0'} m</strong></p>
+          </div>
+          <button type="button" onclick="removeRfqLineItem(${item.id})" class="text-slate-400 hover:text-red-600 p-1" aria-label="Remove line">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function buildFormattedRfqText() {
+      const company = document.getElementById('rfq-company').value.trim() || '[Company / Utility Name]';
+      const contact = document.getElementById('rfq-contact-name').value.trim() || '[Contact Person]';
+      const phone = document.getElementById('rfq-phone').value.trim() || '[Phone Number]';
+      const email = document.getElementById('rfq-email').value.trim() || '[Email Address]';
+      const state = document.getElementById('rfq-state').value.trim() || '[Delivery State]';
+      const gstin = document.getElementById('rfq-gstin').value.trim() || 'N/A';
+
+      const lines = rfqItems.map((item, idx) =>
+        `${idx + 1}. ${item.productName}\n   Core/Size: ${item.specSize || 'Per IS'} | Required Length: ${item.quantity || 'TBD'} Meters`
+      ).join('\n');
+
+      return `REQUEST FOR QUOTATION (BOQ) — SOL CABLES (SOL INNOCAB PVT. LTD.)
+====================================================================
+Organization: ${company}
+Contact Person: ${contact}
+Phone / WhatsApp: ${phone}
+Email: ${email}
+Delivery State / Destination: ${state}
+GSTIN / Tender Ref: ${gstin}
+
+REQUIRED CABLE & CONDUCTOR SCHEDULE:
+${lines}
+
+Kindly share your best ex-works Kundaim (Goa) / FOR destination quotation, standard drum length tolerance, and dispatch lead time.`;
+    }
+
+    function submitRfqEmail() {
+      const company = document.getElementById('rfq-company').value.trim() || 'Bulk Inquiry';
+      const subject = encodeURIComponent(`Bulk RFQ Inquiry — ${company} | SOL Cables`);
+      const body = encodeURIComponent(buildFormattedRfqText());
+      window.location.href = `mailto:sales@solcables.com?subject=${subject}&body=${body}`;
+      showToast('Opening email addressed to sales@solcables.com');
+    }
+
+    function submitRfqWhatsApp() {
+      const text = encodeURIComponent(buildFormattedRfqText());
+      window.open(`https://wa.me/918668797981?text=${text}`, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp chat with SOL Cables Sales Desk');
+    }
+
+    function copyRfqToClipboard() {
+      const text = buildFormattedRfqText();
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.style.position = 'fixed';
+      area.style.left = '-9999px';
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand('copy');
+        showToast('Formatted BOQ copied to clipboard');
+      } catch (e) {
+        showToast('Please use Email or WhatsApp dispatch');
+      }
+      document.body.removeChild(area);
+    }
+
+    function toggleRfqDrawer(open) {
+      const drawer = document.getElementById('rfq-drawer');
+      if (open) {
+        drawer.classList.remove('hidden');
+        drawer.classList.add('flex');
+      } else {
+        drawer.classList.add('hidden');
+        drawer.classList.remove('flex');
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    window.addEventListener('click', (e) => {
+      if (e.target.id === 'spec-modal') closeSpecModal();
+      if (e.target.id === 'info-modal') closeInfoModal();
+      if (e.target.id === 'rfq-drawer') toggleRfqDrawer(false);
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      selectCableConstruction('lt-xlpe');
+      renderProducts();
+      recalculateCableSize();
+      renderRfqItems();
+    });
+  </script>
+</body>
+</html>
